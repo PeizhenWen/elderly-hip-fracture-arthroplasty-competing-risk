@@ -1,0 +1,1284 @@
+{
+  "track_a": {
+    "mortality_30d_white5_only": {
+      "horizon": "0-1m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 46,
+          "n1": 610,
+          "e0": 39,
+          "n0": 615,
+          "horizon": "0-1m"
+        }
+      ]
+    },
+    "mortality_12m_modern": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 7,
+          "n1": 67,
+          "e0": 4,
+          "n0": 74,
+          "horizon": "12m"
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 12,
+          "n1": 66,
+          "e0": 10,
+          "n0": 64,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_12m_modern_pure_ha": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "horizon": "12m"
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 12,
+          "n1": 66,
+          "e0": 10,
+          "n0": 64,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_12m_modern_strict_ha": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_12m_legacy": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 53,
+          "n1": 200,
+          "e0": 62,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Harper 1994",
+          "e1": 20,
+          "n1": 71,
+          "e0": 17,
+          "n0": 66,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Santini 2005",
+          "e1": 13,
+          "n1": 53,
+          "e0": 14,
+          "n0": 53,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Vidovic 2013/2015",
+          "e1": 7,
+          "n1": 38,
+          "e0": 9,
+          "n0": 41,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Sadr & Arden 1977",
+          "e1": 9,
+          "n1": 20,
+          "e0": 4,
+          "n0": 20,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_12m_legacy_rct_only": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 53,
+          "n1": 200,
+          "e0": 62,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Harper 1994",
+          "e1": 20,
+          "n1": 71,
+          "e0": 17,
+          "n0": 66,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Vidovic 2013/2015",
+          "e1": 7,
+          "n1": 38,
+          "e0": 9,
+          "n0": 41,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Sadr & Arden 1977",
+          "e1": 9,
+          "n1": 20,
+          "e0": 4,
+          "n0": 20,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_24m_modern_published": {
+      "horizon": "24m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 73,
+          "n1": 200,
+          "e0": 93,
+          "n0": 200,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 32,
+          "n1": 80,
+          "e0": 35,
+          "n0": 80,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 24,
+          "n1": 79,
+          "e0": 27,
+          "n0": 79,
+          "horizon": "24m"
+        }
+      ]
+    },
+    "mortality_5y_langslet_only": {
+      "horizon": "60m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 60,
+          "n1": 108,
+          "e0": 63,
+          "n0": 105,
+          "horizon": "60m"
+        }
+      ]
+    },
+    "mortality_5y_parker2010_legacy": {
+      "horizon": "60m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 125,
+          "n1": 200,
+          "e0": 119,
+          "n0": 200,
+          "horizon": "60m"
+        }
+      ]
+    },
+    "ppf_intraoperative_modern": {
+      "horizon": "intraoperative",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 3,
+          "n1": 200,
+          "e0": 14,
+          "n0": 200,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 2,
+          "n0": 108,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 0,
+          "n1": 110,
+          "e0": 12,
+          "n0": 91,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 0,
+          "n1": 80,
+          "e0": 6,
+          "n0": 80,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 2,
+          "n0": 79,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 0,
+          "n1": 67,
+          "e0": 9,
+          "n0": 74,
+          "horizon": "intraoperative"
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 2,
+          "n1": 66,
+          "e0": 3,
+          "n0": 64,
+          "horizon": "intraoperative"
+        }
+      ]
+    },
+    "ppf_postoperative_modern_as_reported": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 1,
+          "n1": 80,
+          "e0": 12,
+          "n0": 80,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 2,
+          "n1": 67,
+          "e0": 5,
+          "n0": 74,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "ppf_postoperative_excl_barenius": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 1,
+          "n1": 80,
+          "e0": 12,
+          "n0": 80,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "ppf_postoperative_12m_exact": {
+      "horizon": "12m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "reoperation_modern_as_reported": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 10,
+          "n1": 610,
+          "e0": 12,
+          "n0": 615,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 10,
+          "n1": 200,
+          "e0": 14,
+          "n0": 200,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 7,
+          "n1": 112,
+          "e0": 8,
+          "n0": 108,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 1,
+          "n1": 110,
+          "e0": 3,
+          "n0": 91,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 2,
+          "n1": 80,
+          "e0": 4,
+          "n0": 80,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 4,
+          "n1": 67,
+          "e0": 6,
+          "n0": 74,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 1,
+          "n1": 66,
+          "e0": 0,
+          "n0": 64,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "reoperation_12m_exact": {
+      "horizon": "12m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 10,
+          "n1": 610,
+          "e0": 12,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 7,
+          "n1": 112,
+          "e0": 8,
+          "n0": 108,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 1,
+          "n1": 110,
+          "e0": 3,
+          "n0": 91,
+          "horizon": "12m"
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 1,
+          "n1": 66,
+          "e0": 0,
+          "n0": 64,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "dislocation_modern": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 5,
+          "n1": 610,
+          "e0": 5,
+          "n0": 615,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 2,
+          "n0": 200,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 5,
+          "n1": 112,
+          "e0": 5,
+          "n0": 108,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 5,
+          "n0": 91,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 2,
+          "n1": 80,
+          "e0": 0,
+          "n0": 80,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 2,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "pe_modern": {
+      "horizon": "12m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 5,
+          "n1": 610,
+          "e0": 2,
+          "n0": 615,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 1,
+          "n1": 200,
+          "e0": 0,
+          "n0": 200,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 0,
+          "n1": 112,
+          "e0": 0,
+          "n0": 108,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 6,
+          "n1": 110,
+          "e0": 1,
+          "n0": 91,
+          "horizon": "12m"
+        }
+      ]
+    }
+  },
+  "track_b": {
+    "mortality_12m_modern_exact": {
+      "horizon": "12m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 16,
+          "n1": 115,
+          "e0": 18,
+          "n0": 137,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 4,
+          "n1": 69,
+          "e0": 6,
+          "n0": 69,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 4,
+          "n1": 60,
+          "e0": 3,
+          "n0": 60,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Parker 2019/2023",
+          "e1": 4,
+          "n1": 52,
+          "e0": 2,
+          "n0": 53,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 6,
+          "n1": 43,
+          "e0": 6,
+          "n0": 43,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Iorio 2019 (Dual-Mobility THA)",
+          "e1": 4,
+          "n1": 30,
+          "e0": 5,
+          "n0": 30,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "mortality_24m_modern_published": {
+      "horizon": "24m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 103,
+          "n1": 718,
+          "e0": 95,
+          "n0": 723,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 9,
+          "n0": 69,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 4,
+          "n1": 60,
+          "e0": 4,
+          "n0": 60,
+          "horizon": "24m"
+        }
+      ]
+    },
+    "mortality_4y_modern_published": {
+      "horizon": "48m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 15,
+          "n1": 60,
+          "e0": 14,
+          "n0": 60,
+          "horizon": "48m"
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 17,
+          "n1": 60,
+          "e0": 14,
+          "n0": 60,
+          "horizon": "48m"
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 15,
+          "n1": 43,
+          "e0": 13,
+          "n0": 43,
+          "horizon": "48m"
+        }
+      ]
+    },
+    "mortality_5y_modern_published": {
+      "horizon": "60m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 71,
+          "n1": 115,
+          "e0": 61,
+          "n0": 137,
+          "horizon": "60m"
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 5,
+          "n1": 38,
+          "e0": 7,
+          "n0": 38,
+          "horizon": "60m"
+        }
+      ]
+    },
+    "mortality_9y_baker": {
+      "horizon": "108m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 13,
+          "n1": 40,
+          "e0": 21,
+          "n0": 41,
+          "horizon": "108m"
+        }
+      ]
+    },
+    "mortality_10y_hope": {
+      "horizon": "120m",
+      "sparse": false,
+      "studies": [
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 33,
+          "n1": 60,
+          "e0": 37,
+          "n0": 60,
+          "horizon": "120m"
+        }
+      ]
+    },
+    "reoperation_12m_exact": {
+      "horizon": "12m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Parker 2019/2023",
+          "e1": 4,
+          "n1": 52,
+          "e0": 2,
+          "n0": 53,
+          "horizon": "12m"
+        },
+        {
+          "trial": "Iorio 2019 (Dual-Mobility THA)",
+          "e1": 0,
+          "n1": 30,
+          "e0": 1,
+          "n0": 30,
+          "horizon": "12m"
+        }
+      ]
+    },
+    "reoperation_24m_exact": {
+      "horizon": "24m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 57,
+          "n1": 718,
+          "e0": 60,
+          "n0": 723,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 5,
+          "n0": 69,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 1,
+          "n1": 60,
+          "e0": 2,
+          "n0": 60,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 0,
+          "n1": 17,
+          "e0": 1,
+          "n0": 23,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Sonaje 2018",
+          "e1": 0,
+          "n1": 20,
+          "e0": 1,
+          "n0": 20,
+          "horizon": "24m"
+        }
+      ]
+    },
+    "reoperation_24m_rct_only": {
+      "horizon": "24m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 57,
+          "n1": 718,
+          "e0": 60,
+          "n0": 723,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 5,
+          "n0": 69,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 1,
+          "n1": 60,
+          "e0": 2,
+          "n0": 60,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 0,
+          "n1": 17,
+          "e0": 1,
+          "n0": 23,
+          "horizon": "24m"
+        }
+      ]
+    },
+    "reoperation_4y_exact": {
+      "horizon": "48m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Dorr 1986",
+          "e1": 2,
+          "n1": 39,
+          "e0": 4,
+          "n0": 50,
+          "horizon": "48m"
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 1,
+          "n1": 43,
+          "e0": 5,
+          "n0": 43,
+          "horizon": "48m"
+        }
+      ]
+    },
+    "reoperation_5y_exact": {
+      "horizon": "60m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 2,
+          "n1": 115,
+          "e0": 6,
+          "n0": 137,
+          "horizon": "60m"
+        }
+      ]
+    },
+    "reoperation_9y_baker": {
+      "horizon": "108m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 1,
+          "n1": 40,
+          "e0": 4,
+          "n0": 41,
+          "horizon": "108m"
+        }
+      ]
+    },
+    "dislocation_conventional_tha": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 8,
+          "n1": 115,
+          "e0": 0,
+          "n0": 137,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 0,
+          "n1": 60,
+          "e0": 0,
+          "n0": 60,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Dorr 1986",
+          "e1": 7,
+          "n1": 39,
+          "e0": 2,
+          "n0": 50,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 3,
+          "n1": 40,
+          "e0": 0,
+          "n0": 41,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Sharma 2016",
+          "e1": 0,
+          "n1": 40,
+          "e0": 0,
+          "n0": 40,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 1,
+          "n1": 38,
+          "e0": 0,
+          "n0": 38,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 1,
+          "n1": 17,
+          "e0": 0,
+          "n0": 23,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "dislocation_conventional_tha_rct_only": {
+      "horizon": "as_reported",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 8,
+          "n1": 115,
+          "e0": 0,
+          "n0": 137,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 0,
+          "n1": 60,
+          "e0": 0,
+          "n0": 60,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 3,
+          "n1": 40,
+          "e0": 0,
+          "n0": 41,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Sharma 2016",
+          "e1": 0,
+          "n1": 40,
+          "e0": 0,
+          "n0": 40,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 1,
+          "n1": 38,
+          "e0": 0,
+          "n0": 38,
+          "horizon": "as_reported"
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 1,
+          "n1": 17,
+          "e0": 0,
+          "n0": 23,
+          "horizon": "as_reported"
+        }
+      ]
+    },
+    "dislocation_24m_identifiable": {
+      "horizon": "24m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "horizon": "24m"
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "horizon": "24m"
+        }
+      ]
+    },
+    "dislocation_health_only": {
+      "horizon": "24m",
+      "sparse": true,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "horizon": "24m"
+        }
+      ]
+    }
+  }
+}

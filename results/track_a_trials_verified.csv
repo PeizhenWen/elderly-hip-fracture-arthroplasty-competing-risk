@@ -1,0 +1,18 @@
+trial,pmid,reg,country,gen,pure_ha,horizon_m,mean_age,female_pct,stem_cem,stem_unc,n_cem,n_unc,d_30d_cem,d_30d_unc,d_early_m,d_early_cem,d_early_unc,d_12m_cem,d_12m_unc,d_24m_cem,d_24m_unc,d_late_m,d_late_cem,d_late_unc,reop_m,reop_cem,reop_unc,ppf_intra_cem,ppf_intra_unc,ppf_post_cem,ppf_post_unc,disloc_cem,disloc_unc,pe_cem,pe_unc,reop_12m_cem,reop_12m_unc,ppf_post_36m_cem,ppf_post_36m_unc,ppf_post_60m_cem,ppf_post_60m_unc,n_mort_cem,n_mort_unc
+Fernandez 2022 (WHiTE 5),35139272,ISRCTN18393176,UK,modern,True,12,84.4,67.9,ODEP-rated cemented,Modern HA-coated uncemented,610,615,46.0,39.0,4.0,87.0,103.0,146.0,171.0,,,,,,12.0,10.0,12.0,,,3.0,13.0,5.0,5.0,5.0,2.0,,,,,,,610,615
+Parker 2020/2023,31888358;37907087,NCT02998034,UK,modern,True,36,84.8,68.3,Exeter/CPT polished taper,Furlong HA-coated,200,200,4.0,0.0,4.0,33.0,35.0,51.0,64.0,73.0,93.0,36.0,95.0,115.0,36.0,10.0,14.0,3.0,14.0,2.0,5.0,2.0,2.0,1.0,0.0,7.0,9.0,6.0,6.0,,,200,200
+Talsnes 2013,23532371,NCT00800124,Norway,modern,True,12,84.1,75.4,Landos Titan cemented,Landos Corail HA-coated,162,172,,,,,,39.0,52.0,,,,,,,,,,,,,,,,,,,,,,,162,172
+Figved 2009 / Langslet 2014,19130162;24081667,NCT00491673,Norway,modern,True,60,83.2,76.0,Spectron EF cemented,Corail HA-coated,112,108,,,3.0,13.0,15.0,20.0,30.0,,,60.0,60.0,63.0,12.0,7.0,8.0,1.0,2.0,1.0,4.0,5.0,5.0,0.0,0.0,,,,,1.0,8.0,108,105
+Moerman 2017,28431543,NTR1508,Netherlands,modern,True,12,83.5,71.1,Müller Straight cemented,DB-10 HA-coated,110,91,1.0,0.0,,,,21.0,25.0,,,,,,12.0,1.0,3.0,0.0,12.0,3.0,2.0,3.0,5.0,6.0,1.0,,,,,,,110,91
+Taylor 2012,22488613,ACTRN12606000435583,New Zealand,modern,True,24,85.2,68.8,Exeter cemented,Zweymüller Alloclassic,80,80,,,1.5,10.0,10.0,25.0,23.0,32.0,35.0,,,,24.0,2.0,4.0,0.0,6.0,1.0,12.0,2.0,0.0,,,,,,,,,80,80
+Movrin 2020,32175901,NR,Slovenia,modern,True,24,85.0,59.5,Ecofit cemented,Ecofit uncemented tapered,79,79,7.0,3.0,0.25,7.0,3.0,,,24.0,27.0,,,,,,,0.0,2.0,0.0,1.0,2.0,1.0,,,,,,,,,79,79
+Inngul 2015 / Barenius 2018,26530648;30062941,NCT01798472,Sweden,modern,False,48,81.3,70.2,Exeter cemented (HA/THA),Bi-Metric HA-coated (HA/THA),67,74,,,4.0,4.0,1.0,7.0,4.0,,,48.0,16.0,20.0,48.0,4.0,6.0,0.0,9.0,2.0,5.0,,,,,,,,,,,67,74
+DeAngelis 2012,22198652,NCT01114646,USA,modern,True,12,82.3,76.9,VerSys LD/Fx cemented,VerSys Beaded FullCoat,66,64,,,3.0,8.0,5.0,12.0,10.0,,,,,,12.0,1.0,0.0,2.0,3.0,,,,,,,,,,,,,66,64
+Parker 2010,20044689,NR,UK,legacy,True,60,83.0,77.0,Thompson cemented,Austin-Moore uncemented,200,200,,,3.0,22.0,29.0,53.0,62.0,,,60.0,125.0,119.0,60.0,11.0,18.0,0.0,14.0,0.0,3.0,2.0,1.0,,,,,,,,,200,200
+Harper 1994,Cochrane-CD013410,NR,UK,legacy,True,12,82.0,80.0,Thompson cemented,Thompson uncemented,71,66,,,3.0,12.0,6.0,20.0,17.0,,,,,,,,,,,,,4.0,1.0,,,,,,,,,71,66
+Sonne-Holm 1982,6758474,NR,Denmark,legacy,True,12,76.0,67.0,Moore cemented,Moore uncemented,55,57,,,1.5,11.0,11.0,,,,,,,,,,,,,,,,,,,,,,,,,55,57
+Santini 2005,Cochrane-CD013410,NR,Italy,legacy,True,12,80.9,76.4,Bipolar cemented,Bipolar uncemented,53,53,3.0,2.0,1.0,3.0,2.0,13.0,14.0,,,,,,,,,,,0.0,2.0,1.0,0.0,,,,,,,,,53,53
+Branfoot 2000,Cochrane-CD013410,NR,UK,legacy,True,16,82.0,78.0,Thompson cemented,Thompson uncemented,38,53,,,,,,7.0,14.0,,,,,,,,,,,,,,,,,,,,,,,38,53
+Vidovic 2013/2015,24060022,NR,Croatia,legacy,True,12,85.2,100.0,Modular cemented,Austin-Moore uncemented,38,41,,,,,,7.0,9.0,,,,,,,,,,,,,,,,,,,,,,,38,41
+Emery 1991,2005165,NR,UK,legacy,True,17,78.8,86.8,Thompson bipolar cemented,Moore bipolar uncemented,27,26,,,3.0,4.0,3.0,8.0,6.0,,,,,,,,,,,,,,,,,,,,,,,27,26
+Sadr & Arden 1977,881256,NR,UK,legacy,True,17,79.0,85.0,Thompson cemented,Proplast uncemented,20,20,,,1.5,5.0,2.0,9.0,4.0,,,,,,,,,,,,,0.0,1.0,,,,,,,,,20,20

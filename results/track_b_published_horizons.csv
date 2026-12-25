@@ -1,0 +1,15 @@
+trial,mortality_horizon_months,deaths_tha,deaths_ha,reoperation_horizon_months,reoperations_tha,reoperations_ha,n_tha,n_ha,ten_year_deaths_tha,ten_year_deaths_ha,twelve_year_deaths_tha,twelve_year_deaths_ha
+HEALTH Investigators 2019,,,,24.0,57.0,60.0,718,723,,,,
+van den Bekerom 2010 / Tol 2017,60.0,71.0,61.0,60.0,2.0,6.0,115,137,,,97.0,105.0
+Keating 2005/2006 (3-arm concurrent),,,,24.0,6.0,5.0,69,69,,,,
+Chammout 2019 / Mili-Schmidt 2026 (HOPE),48.0,15.0,14.0,24.0,1.0,2.0,60,60,33.0,37.0,,
+Blomfeldt 2007 / Hedbeck 2011,48.0,17.0,14.0,,,,60,60,,,,
+Parker 2019/2023,,,,12.0,4.0,2.0,52,53,,,,
+Dorr 1986,,,,48.0,2.0,4.0,39,50,,,,
+Mouzopoulos 2008,48.0,15.0,13.0,48.0,1.0,5.0,43,43,,,,
+Baker 2006 / Avery 2011,108.0,13.0,21.0,108.0,1.0,4.0,40,41,,,,
+Sharma 2016,,,,,,,40,40,,,,
+Xu 2017,60.0,5.0,7.0,,,,38,38,,,,
+Iorio 2019 (Dual-Mobility THA),,,,12.0,0.0,1.0,30,30,,,,
+Macaulay 2008,34.0,5.0,9.0,24.0,0.0,1.0,17,23,,,,
+Sonaje 2018,,,,24.0,0.0,1.0,20,20,,,,

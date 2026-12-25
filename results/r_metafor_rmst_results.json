@@ -1,0 +1,4671 @@
+{
+  "r_version": "R version 4.5.3 (2026-03-11)",
+  "metafor_version": "5.2.1",
+  "survRM2_version": "1.0.5",
+  "survival_version": "3.8.6",
+  "track_a": {
+    "mortality_30d_white5_only": {
+      "endpoint": "mortality_30d_white5_only",
+      "horizon": "0-1m",
+      "sparse": false,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 46,
+      "n_arm1": 610,
+      "events_arm0": 39,
+      "n_arm0": 615,
+      "rate_arm1_pct": 7.54,
+      "rate_arm0_pct": 6.34,
+      "events_arm1_all": 46,
+      "n_arm1_all": 610,
+      "events_arm0_all": 39,
+      "n_arm0_all": 615,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 46,
+          "n1": 610,
+          "e0": 39,
+          "n0": 615,
+          "rr": 1.189,
+          "ci_lo": 0.788,
+          "ci_hi": 1.795,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.1892,
+        "ci_lo": 0.7879,
+        "ci_hi": 1.7948,
+        "p": 0.4095,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": 1.2,
+        "ci_lo": -1.65,
+        "ci_hi": 4.05,
+        "p": 0.4088
+      },
+      "mh_rr": {
+        "est": 1.1892,
+        "ci_lo": 0.7879,
+        "ci_hi": 1.7948,
+        "p": 0.4095
+      }
+    },
+    "mortality_12m_modern": {
+      "endpoint": "mortality_12m_modern",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 8,
+      "k_estimable": 8,
+      "excluded_double_zero": [],
+      "events_arm1": 321,
+      "n_arm1": 1403,
+      "events_arm0": 379,
+      "n_arm0": 1401,
+      "rate_arm1_pct": 22.88,
+      "rate_arm0_pct": 27.05,
+      "events_arm1_all": 321,
+      "n_arm1_all": 1403,
+      "events_arm0_all": 379,
+      "n_arm0_all": 1401,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "rr": 0.861,
+          "ci_lo": 0.712,
+          "ci_hi": 1.041,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "rr": 0.797,
+          "ci_lo": 0.584,
+          "ci_hi": 1.088,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "rr": 0.796,
+          "ci_lo": 0.558,
+          "ci_hi": 1.136,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "rr": 0.648,
+          "ci_lo": 0.394,
+          "ci_hi": 1.066,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "rr": 0.695,
+          "ci_lo": 0.418,
+          "ci_hi": 1.156,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "rr": 1.087,
+          "ci_lo": 0.677,
+          "ci_hi": 1.746,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 7,
+          "n1": 67,
+          "e0": 4,
+          "n0": 74,
+          "rr": 1.933,
+          "ci_lo": 0.592,
+          "ci_hi": 6.31,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 12,
+          "n1": 66,
+          "e0": 10,
+          "n0": 64,
+          "rr": 1.164,
+          "ci_lo": 0.541,
+          "ci_hi": 2.502,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8432,
+        "ci_lo": 0.7221,
+        "ci_hi": 0.9846,
+        "p": 0.0353,
+        "tau2": 0,
+        "I2": 0.01,
+        "Q": 5.569,
+        "Q_p": 0.5909,
+        "df": 7,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.8432,
+        "ci_lo": 0.7343,
+        "ci_hi": 0.9682,
+        "p": 0.0224,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.8432,
+        "ci_lo": 0.7415,
+        "ci_hi": 0.9588,
+        "p": 0.0093
+      },
+      "pm_knha_rr": {
+        "est": 0.8432,
+        "ci_lo": 0.7221,
+        "ci_hi": 0.9846,
+        "p": 0.0353,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -3.47,
+        "ci_lo": -7.4,
+        "ci_hi": 0.47,
+        "p": 0.0756
+      },
+      "mh_rr": {
+        "est": 0.845,
+        "ci_lo": 0.7433,
+        "ci_hi": 0.9605,
+        "p": 0.01
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 8,
+        "est": 0.7967,
+        "ci_lo": 0.6704,
+        "ci_hi": 0.9468,
+        "p": 0.0098,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.8288,
+          "ci_lo": 0.6669,
+          "ci_hi": 1.03,
+          "p": 0.0789
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.853,
+          "ci_lo": 0.7153,
+          "ci_hi": 1.0173,
+          "p": 0.0693
+        },
+        {
+          "omitted": "Talsnes 2013",
+          "rr": 0.8505,
+          "ci_lo": 0.7161,
+          "ci_hi": 1.0101,
+          "p": 0.0608
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.8592,
+          "ci_lo": 0.7278,
+          "ci_hi": 1.0143,
+          "p": 0.0666
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.8544,
+          "ci_lo": 0.7238,
+          "ci_hi": 1.0084,
+          "p": 0.0592
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.8264,
+          "ci_lo": 0.6995,
+          "ci_hi": 0.9762,
+          "p": 0.0312
+        },
+        {
+          "omitted": "Inngul 2015 / Barenius 2018",
+          "rr": 0.8349,
+          "ci_lo": 0.7105,
+          "ci_hi": 0.9811,
+          "p": 0.0339
+        },
+        {
+          "omitted": "DeAngelis 2012",
+          "rr": 0.8354,
+          "ci_lo": 0.7099,
+          "ci_hi": 0.983,
+          "p": 0.0353
+        }
+      ]
+    },
+    "mortality_12m_modern_pure_ha": {
+      "endpoint": "mortality_12m_modern_pure_ha",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 7,
+      "k_estimable": 7,
+      "excluded_double_zero": [],
+      "events_arm1": 314,
+      "n_arm1": 1336,
+      "events_arm0": 375,
+      "n_arm0": 1327,
+      "rate_arm1_pct": 23.5,
+      "rate_arm0_pct": 28.26,
+      "events_arm1_all": 314,
+      "n_arm1_all": 1336,
+      "events_arm0_all": 375,
+      "n_arm0_all": 1327,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "rr": 0.861,
+          "ci_lo": 0.712,
+          "ci_hi": 1.041,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "rr": 0.797,
+          "ci_lo": 0.584,
+          "ci_hi": 1.088,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "rr": 0.796,
+          "ci_lo": 0.558,
+          "ci_hi": 1.136,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "rr": 0.648,
+          "ci_lo": 0.394,
+          "ci_hi": 1.066,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "rr": 0.695,
+          "ci_lo": 0.418,
+          "ci_hi": 1.156,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "rr": 1.087,
+          "ci_lo": 0.677,
+          "ci_hi": 1.746,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 12,
+          "n1": 66,
+          "e0": 10,
+          "n0": 64,
+          "rr": 1.164,
+          "ci_lo": 0.541,
+          "ci_hi": 2.502,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8349,
+        "ci_lo": 0.7105,
+        "ci_hi": 0.9811,
+        "p": 0.0339,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 3.658,
+        "Q_p": 0.7229,
+        "df": 6,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.8349,
+        "ci_lo": 0.7361,
+        "ci_hi": 0.947,
+        "p": 0.0127,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.8349,
+        "ci_lo": 0.7337,
+        "ci_hi": 0.9501,
+        "p": 0.0062
+      },
+      "pm_knha_rr": {
+        "est": 0.8349,
+        "ci_lo": 0.7105,
+        "ci_hi": 0.9811,
+        "p": 0.0339,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -4.63,
+        "ci_lo": -8.75,
+        "ci_hi": -0.5,
+        "p": 0.0336
+      },
+      "mh_rr": {
+        "est": 0.834,
+        "ci_lo": 0.733,
+        "ci_hi": 0.9488,
+        "p": 0.0058
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 7,
+        "est": 0.782,
+        "ci_lo": 0.6569,
+        "ci_hi": 0.931,
+        "p": 0.0057,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.8134,
+          "ci_lo": 0.6457,
+          "ci_hi": 1.0246,
+          "p": 0.0698
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.843,
+          "ci_lo": 0.6997,
+          "ci_hi": 1.0157,
+          "p": 0.0651
+        },
+        {
+          "omitted": "Talsnes 2013",
+          "rr": 0.8409,
+          "ci_lo": 0.701,
+          "ci_hi": 1.0088,
+          "p": 0.0581
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.8503,
+          "ci_lo": 0.7134,
+          "ci_hi": 1.0134,
+          "p": 0.0636
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.8455,
+          "ci_lo": 0.7096,
+          "ci_hi": 1.0074,
+          "p": 0.0571
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.8174,
+          "ci_lo": 0.6854,
+          "ci_hi": 0.9749,
+          "p": 0.0322
+        },
+        {
+          "omitted": "DeAngelis 2012",
+          "rr": 0.8268,
+          "ci_lo": 0.6962,
+          "ci_hi": 0.9819,
+          "p": 0.0361
+        }
+      ]
+    },
+    "mortality_12m_modern_strict_ha": {
+      "endpoint": "mortality_12m_modern_strict_ha",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 6,
+      "k_estimable": 6,
+      "excluded_double_zero": [],
+      "events_arm1": 302,
+      "n_arm1": 1270,
+      "events_arm0": 365,
+      "n_arm0": 1263,
+      "rate_arm1_pct": 23.78,
+      "rate_arm0_pct": 28.9,
+      "events_arm1_all": 302,
+      "n_arm1_all": 1270,
+      "events_arm0_all": 365,
+      "n_arm0_all": 1263,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 146,
+          "n1": 610,
+          "e0": 171,
+          "n0": 615,
+          "rr": 0.861,
+          "ci_lo": 0.712,
+          "ci_hi": 1.041,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 51,
+          "n1": 200,
+          "e0": 64,
+          "n0": 200,
+          "rr": 0.797,
+          "ci_lo": 0.584,
+          "ci_hi": 1.088,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Talsnes 2013",
+          "e1": 39,
+          "n1": 162,
+          "e0": 52,
+          "n0": 172,
+          "rr": 0.796,
+          "ci_lo": 0.558,
+          "ci_hi": 1.136,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 20,
+          "n1": 108,
+          "e0": 30,
+          "n0": 105,
+          "rr": 0.648,
+          "ci_lo": 0.394,
+          "ci_hi": 1.066,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 21,
+          "n1": 110,
+          "e0": 25,
+          "n0": 91,
+          "rr": 0.695,
+          "ci_lo": 0.418,
+          "ci_hi": 1.156,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 25,
+          "n1": 80,
+          "e0": 23,
+          "n0": 80,
+          "rr": 1.087,
+          "ci_lo": 0.677,
+          "ci_hi": 1.746,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8268,
+        "ci_lo": 0.6962,
+        "ci_hi": 0.9819,
+        "p": 0.0361,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 2.914,
+        "Q_p": 0.7132,
+        "df": 5,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.8268,
+        "ci_lo": 0.7251,
+        "ci_hi": 0.9428,
+        "p": 0.0137,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.8268,
+        "ci_lo": 0.7252,
+        "ci_hi": 0.9426,
+        "p": 0.0045
+      },
+      "pm_knha_rr": {
+        "est": 0.8268,
+        "ci_lo": 0.6962,
+        "ci_hi": 0.9819,
+        "p": 0.0361,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -5.14,
+        "ci_lo": -9.62,
+        "ci_hi": -0.65,
+        "p": 0.0322
+      },
+      "mh_rr": {
+        "est": 0.8248,
+        "ci_lo": 0.7236,
+        "ci_hi": 0.9402,
+        "p": 0.0039
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 6,
+        "est": 0.7696,
+        "ci_lo": 0.6443,
+        "ci_hi": 0.9192,
+        "p": 0.0039,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.7973,
+          "ci_lo": 0.6171,
+          "ci_hi": 1.0301,
+          "p": 0.0701
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.8334,
+          "ci_lo": 0.6791,
+          "ci_hi": 1.0228,
+          "p": 0.0689
+        },
+        {
+          "omitted": "Talsnes 2013",
+          "rr": 0.8317,
+          "ci_lo": 0.6811,
+          "ci_hi": 1.0157,
+          "p": 0.0626
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.8419,
+          "ci_lo": 0.6945,
+          "ci_hi": 1.0207,
+          "p": 0.0681
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.8371,
+          "ci_lo": 0.6907,
+          "ci_hi": 1.0145,
+          "p": 0.062
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.8083,
+          "ci_lo": 0.6662,
+          "ci_hi": 0.9806,
+          "p": 0.0377
+        }
+      ]
+    },
+    "mortality_12m_legacy": {
+      "endpoint": "mortality_12m_legacy",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 5,
+      "k_estimable": 5,
+      "excluded_double_zero": [],
+      "events_arm1": 102,
+      "n_arm1": 382,
+      "events_arm0": 106,
+      "n_arm0": 380,
+      "rate_arm1_pct": 26.7,
+      "rate_arm0_pct": 27.89,
+      "events_arm1_all": 102,
+      "n_arm1_all": 382,
+      "events_arm0_all": 106,
+      "n_arm0_all": 380,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 53,
+          "n1": 200,
+          "e0": 62,
+          "n0": 200,
+          "rr": 0.855,
+          "ci_lo": 0.627,
+          "ci_hi": 1.165,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Harper 1994",
+          "e1": 20,
+          "n1": 71,
+          "e0": 17,
+          "n0": 66,
+          "rr": 1.094,
+          "ci_lo": 0.629,
+          "ci_hi": 1.901,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Santini 2005",
+          "e1": 13,
+          "n1": 53,
+          "e0": 14,
+          "n0": 53,
+          "rr": 0.929,
+          "ci_lo": 0.484,
+          "ci_hi": 1.782,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Vidovic 2013/2015",
+          "e1": 7,
+          "n1": 38,
+          "e0": 9,
+          "n0": 41,
+          "rr": 0.839,
+          "ci_lo": 0.347,
+          "ci_hi": 2.031,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Sadr & Arden 1977",
+          "e1": 9,
+          "n1": 20,
+          "e0": 4,
+          "n0": 20,
+          "rr": 2.25,
+          "ci_lo": 0.826,
+          "ci_hi": 6.125,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.9504,
+        "ci_lo": 0.6826,
+        "ci_hi": 1.3234,
+        "p": 0.6919,
+        "tau2": 1e-05,
+        "I2": 0.01,
+        "Q": 3.622,
+        "Q_p": 0.4595,
+        "df": 4,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.9504,
+        "ci_lo": 0.6936,
+        "ci_hi": 1.3024,
+        "p": 0.6774,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.9504,
+        "ci_lo": 0.7524,
+        "ci_hi": 1.2007,
+        "p": 0.6699
+      },
+      "pm_knha_rr": {
+        "est": 0.9504,
+        "ci_lo": 0.6826,
+        "ci_hi": 1.3233,
+        "p": 0.6918,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.28,
+        "ci_lo": -10.4,
+        "ci_hi": 7.83,
+        "p": 0.7156
+      },
+      "mh_rr": {
+        "est": 0.9554,
+        "ci_lo": 0.7574,
+        "ci_hi": 1.2051,
+        "p": 0.7
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 5,
+        "est": 0.9389,
+        "ci_lo": 0.6821,
+        "ci_hi": 1.2924,
+        "p": 0.6991,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Parker 2010",
+          "rr": 1.0929,
+          "ci_lo": 0.6134,
+          "ci_hi": 1.9474,
+          "p": 0.658
+        },
+        {
+          "omitted": "Harper 1994",
+          "rr": 0.9219,
+          "ci_lo": 0.5934,
+          "ci_hi": 1.4321,
+          "p": 0.5981
+        },
+        {
+          "omitted": "Santini 2005",
+          "rr": 0.9597,
+          "ci_lo": 0.607,
+          "ci_hi": 1.5173,
+          "p": 0.7937
+        },
+        {
+          "omitted": "Vidovic 2013/2015",
+          "rr": 0.9594,
+          "ci_lo": 0.6257,
+          "ci_hi": 1.4709,
+          "p": 0.7777
+        },
+        {
+          "omitted": "Sadr & Arden 1977",
+          "rr": 0.9044,
+          "ci_lo": 0.6123,
+          "ci_hi": 1.3361,
+          "p": 0.4726
+        }
+      ]
+    },
+    "mortality_12m_legacy_rct_only": {
+      "endpoint": "mortality_12m_legacy_rct_only",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 4,
+      "k_estimable": 4,
+      "excluded_double_zero": [],
+      "events_arm1": 89,
+      "n_arm1": 329,
+      "events_arm0": 92,
+      "n_arm0": 327,
+      "rate_arm1_pct": 27.05,
+      "rate_arm0_pct": 28.13,
+      "events_arm1_all": 89,
+      "n_arm1_all": 329,
+      "events_arm0_all": 92,
+      "n_arm0_all": 327,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 53,
+          "n1": 200,
+          "e0": 62,
+          "n0": 200,
+          "rr": 0.855,
+          "ci_lo": 0.627,
+          "ci_hi": 1.165,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Harper 1994",
+          "e1": 20,
+          "n1": 71,
+          "e0": 17,
+          "n0": 66,
+          "rr": 1.094,
+          "ci_lo": 0.629,
+          "ci_hi": 1.901,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Vidovic 2013/2015",
+          "e1": 7,
+          "n1": 38,
+          "e0": 9,
+          "n0": 41,
+          "rr": 0.839,
+          "ci_lo": 0.347,
+          "ci_hi": 2.031,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Sadr & Arden 1977",
+          "e1": 9,
+          "n1": 20,
+          "e0": 4,
+          "n0": 20,
+          "rr": 2.25,
+          "ci_lo": 0.826,
+          "ci_hi": 6.125,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.9597,
+        "ci_lo": 0.607,
+        "ci_hi": 1.5173,
+        "p": 0.7937,
+        "tau2": 0.0028,
+        "I2": 2.91,
+        "Q": 3.617,
+        "Q_p": 0.3059,
+        "df": 3,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.9597,
+        "ci_lo": 0.607,
+        "ci_hi": 1.5173,
+        "p": 0.7937,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.9597,
+        "ci_lo": 0.7399,
+        "ci_hi": 1.2449,
+        "p": 0.7568
+      },
+      "pm_knha_rr": {
+        "est": 0.9943,
+        "ci_lo": 0.591,
+        "ci_hi": 1.6728,
+        "p": 0.9743,
+        "tau2": 0.025,
+        "I2": 21.08
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.18,
+        "ci_lo": -14.21,
+        "ci_hi": 11.84,
+        "p": 0.7912
+      },
+      "mh_rr": {
+        "est": 0.9594,
+        "ci_lo": 0.7483,
+        "ci_hi": 1.2301,
+        "p": 0.744
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 4,
+        "est": 0.9442,
+        "ci_lo": 0.6699,
+        "ci_hi": 1.3309,
+        "p": 0.7431,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Parker 2010",
+          "rr": 1.1712,
+          "ci_lo": 0.437,
+          "ci_hi": 3.1391,
+          "p": 0.5618
+        },
+        {
+          "omitted": "Harper 1994",
+          "rr": 1.0071,
+          "ci_lo": 0.3285,
+          "ci_hi": 3.0873,
+          "p": 0.9809
+        },
+        {
+          "omitted": "Vidovic 2013/2015",
+          "rr": 1.0448,
+          "ci_lo": 0.4027,
+          "ci_hi": 2.7104,
+          "p": 0.8616
+        },
+        {
+          "omitted": "Sadr & Arden 1977",
+          "rr": 0.9007,
+          "ci_lo": 0.5107,
+          "ci_hi": 1.5886,
+          "p": 0.5109
+        }
+      ]
+    },
+    "mortality_24m_modern_published": {
+      "endpoint": "mortality_24m_modern_published",
+      "horizon": "24m",
+      "sparse": false,
+      "k_total": 3,
+      "k_estimable": 3,
+      "excluded_double_zero": [],
+      "events_arm1": 129,
+      "n_arm1": 359,
+      "events_arm0": 155,
+      "n_arm0": 359,
+      "rate_arm1_pct": 35.93,
+      "rate_arm0_pct": 43.18,
+      "events_arm1_all": 129,
+      "n_arm1_all": 359,
+      "events_arm0_all": 155,
+      "n_arm0_all": 359,
+      "studies": [
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 73,
+          "n1": 200,
+          "e0": 93,
+          "n0": 200,
+          "rr": 0.785,
+          "ci_lo": 0.62,
+          "ci_hi": 0.993,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 32,
+          "n1": 80,
+          "e0": 35,
+          "n0": 80,
+          "rr": 0.914,
+          "ci_lo": 0.634,
+          "ci_hi": 1.318,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 24,
+          "n1": 79,
+          "e0": 27,
+          "n0": 79,
+          "rr": 0.889,
+          "ci_lo": 0.565,
+          "ci_hi": 1.398,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8314,
+        "ci_lo": 0.5582,
+        "ci_hi": 1.2383,
+        "p": 0.1843,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.572,
+        "Q_p": 0.7513,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.8314,
+        "ci_lo": 0.6719,
+        "ci_hi": 1.0288,
+        "p": 0.065,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.8314,
+        "ci_lo": 0.6934,
+        "ci_hi": 0.9969,
+        "p": 0.0462
+      },
+      "pm_knha_rr": {
+        "est": 0.8314,
+        "ci_lo": 0.5582,
+        "ci_hi": 1.2383,
+        "p": 0.1843,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -7.18,
+        "ci_lo": -22.77,
+        "ci_hi": 8.41,
+        "p": 0.1862
+      },
+      "mh_rr": {
+        "est": 0.8323,
+        "ci_lo": 0.694,
+        "ci_hi": 0.998,
+        "p": 0.0476
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 0.7368,
+        "ci_lo": 0.5452,
+        "ci_hi": 0.9956,
+        "p": 0.0468,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.9042,
+          "ci_lo": 0.1429,
+          "ci_hi": 5.7194,
+          "p": 0.6138
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.806,
+          "ci_lo": 0.2079,
+          "ci_hi": 3.1248,
+          "p": 0.2924
+        },
+        {
+          "omitted": "Movrin 2020",
+          "rr": 0.8209,
+          "ci_lo": 0.2273,
+          "ci_hi": 2.9644,
+          "p": 0.3012
+        }
+      ]
+    },
+    "mortality_5y_langslet_only": {
+      "endpoint": "mortality_5y_langslet_only",
+      "horizon": "60m",
+      "sparse": false,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 60,
+      "n_arm1": 108,
+      "events_arm0": 63,
+      "n_arm0": 105,
+      "rate_arm1_pct": 55.56,
+      "rate_arm0_pct": 60,
+      "events_arm1_all": 60,
+      "n_arm1_all": 108,
+      "events_arm0_all": 63,
+      "n_arm0_all": 105,
+      "studies": [
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 60,
+          "n1": 108,
+          "e0": 63,
+          "n0": 105,
+          "rr": 0.926,
+          "ci_lo": 0.736,
+          "ci_hi": 1.165,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.9259,
+        "ci_lo": 0.7358,
+        "ci_hi": 1.1652,
+        "p": 0.5117,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": -4.44,
+        "ci_lo": -17.7,
+        "ci_hi": 8.81,
+        "p": 0.511
+      },
+      "mh_rr": {
+        "est": 0.9259,
+        "ci_lo": 0.7358,
+        "ci_hi": 1.1652,
+        "p": 0.5117
+      }
+    },
+    "mortality_5y_parker2010_legacy": {
+      "endpoint": "mortality_5y_parker2010_legacy",
+      "horizon": "60m",
+      "sparse": false,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 125,
+      "n_arm1": 200,
+      "events_arm0": 119,
+      "n_arm0": 200,
+      "rate_arm1_pct": 62.5,
+      "rate_arm0_pct": 59.5,
+      "events_arm1_all": 125,
+      "n_arm1_all": 200,
+      "events_arm0_all": 119,
+      "n_arm0_all": 200,
+      "studies": [
+        {
+          "trial": "Parker 2010",
+          "e1": 125,
+          "n1": 200,
+          "e0": 119,
+          "n0": 200,
+          "rr": 1.05,
+          "ci_lo": 0.898,
+          "ci_hi": 1.229,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.0504,
+        "ci_lo": 0.8979,
+        "ci_hi": 1.2288,
+        "p": 0.5387,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": 3,
+        "ci_lo": -6.56,
+        "ci_hi": 12.56,
+        "p": 0.5383
+      },
+      "mh_rr": {
+        "est": 1.0504,
+        "ci_lo": 0.8979,
+        "ci_hi": 1.2288,
+        "p": 0.5387
+      }
+    },
+    "ppf_intraoperative_modern": {
+      "endpoint": "ppf_intraoperative_modern",
+      "horizon": "intraoperative",
+      "sparse": true,
+      "k_total": 7,
+      "k_estimable": 7,
+      "excluded_double_zero": [],
+      "events_arm1": 6,
+      "n_arm1": 714,
+      "events_arm0": 48,
+      "n_arm0": 696,
+      "rate_arm1_pct": 0.84,
+      "rate_arm0_pct": 6.9,
+      "events_arm1_all": 6,
+      "n_arm1_all": 714,
+      "events_arm0_all": 48,
+      "n_arm0_all": 696,
+      "studies": [
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 3,
+          "n1": 200,
+          "e0": 14,
+          "n0": 200,
+          "rr": 0.214,
+          "ci_lo": 0.063,
+          "ci_hi": 0.734,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 2,
+          "n0": 108,
+          "rr": 0.482,
+          "ci_lo": 0.044,
+          "ci_hi": 5.24,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 0,
+          "n1": 110,
+          "e0": 12,
+          "n0": 91,
+          "rr": 0.033,
+          "ci_lo": 0.002,
+          "ci_hi": 0.552,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 0,
+          "n1": 80,
+          "e0": 6,
+          "n0": 80,
+          "rr": 0.077,
+          "ci_lo": 0.004,
+          "ci_hi": 1.343,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 2,
+          "n0": 79,
+          "rr": 0.2,
+          "ci_lo": 0.01,
+          "ci_hi": 4.1,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 0,
+          "n1": 67,
+          "e0": 9,
+          "n0": 74,
+          "rr": 0.058,
+          "ci_lo": 0.003,
+          "ci_hi": 0.979,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 2,
+          "n1": 66,
+          "e0": 3,
+          "n0": 64,
+          "rr": 0.646,
+          "ci_lo": 0.112,
+          "ci_hi": 3.742,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.2102,
+        "ci_lo": 0.0794,
+        "ci_hi": 0.5567,
+        "p": 0.0078,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 4.967,
+        "Q_p": 0.548,
+        "df": 6,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.2102,
+        "ci_lo": 0.0866,
+        "ci_hi": 0.5099,
+        "p": 0.0051,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.2102,
+        "ci_lo": 0.0963,
+        "ci_hi": 0.4586,
+        "p": 0.0001
+      },
+      "pm_knha_rr": {
+        "est": 0.2102,
+        "ci_lo": 0.0794,
+        "ci_hi": 0.5567,
+        "p": 0.0078,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -5.52,
+        "ci_lo": -9.87,
+        "ci_hi": -1.16,
+        "p": 0.0211
+      },
+      "mh_rr": {
+        "est": 0.122,
+        "ci_lo": 0.0527,
+        "ci_hi": 0.2825,
+        "p": 0
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 7,
+        "est": 0.1117,
+        "ci_lo": 0.0474,
+        "ci_hi": 0.2634,
+        "p": 0,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.1946,
+          "ci_lo": 0.0462,
+          "ci_hi": 0.8201,
+          "p": 0.0328
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.1903,
+          "ci_lo": 0.0645,
+          "ci_hi": 0.5619,
+          "p": 0.011
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.2452,
+          "ci_lo": 0.0845,
+          "ci_hi": 0.7111,
+          "p": 0.0194
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.2279,
+          "ci_lo": 0.0787,
+          "ci_hi": 0.6601,
+          "p": 0.016
+        },
+        {
+          "omitted": "Movrin 2020",
+          "rr": 0.2109,
+          "ci_lo": 0.0731,
+          "ci_hi": 0.6083,
+          "p": 0.0129
+        },
+        {
+          "omitted": "Inngul 2015 / Barenius 2018",
+          "rr": 0.2338,
+          "ci_lo": 0.0806,
+          "ci_hi": 0.6778,
+          "p": 0.0171
+        },
+        {
+          "omitted": "DeAngelis 2012",
+          "rr": 0.1594,
+          "ci_lo": 0.0509,
+          "ci_hi": 0.4996,
+          "p": 0.0091
+        }
+      ]
+    },
+    "ppf_postoperative_modern_as_reported": {
+      "endpoint": "ppf_postoperative_modern_as_reported",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 7,
+      "k_estimable": 7,
+      "excluded_double_zero": [],
+      "events_arm1": 12,
+      "n_arm1": 1258,
+      "events_arm0": 42,
+      "n_arm0": 1247,
+      "rate_arm1_pct": 0.95,
+      "rate_arm0_pct": 3.37,
+      "events_arm1_all": 12,
+      "n_arm1_all": 1258,
+      "events_arm0_all": 42,
+      "n_arm0_all": 1247,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "rr": 0.233,
+          "ci_lo": 0.067,
+          "ci_hi": 0.812,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "rr": 0.4,
+          "ci_lo": 0.079,
+          "ci_hi": 2.038,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "rr": 0.241,
+          "ci_lo": 0.027,
+          "ci_hi": 2.123,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "rr": 1.241,
+          "ci_lo": 0.212,
+          "ci_hi": 7.267,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 1,
+          "n1": 80,
+          "e0": 12,
+          "n0": 80,
+          "rr": 0.083,
+          "ci_lo": 0.011,
+          "ci_hi": 0.626,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 8.06,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 2,
+          "n1": 67,
+          "e0": 5,
+          "n0": 74,
+          "rr": 0.442,
+          "ci_lo": 0.089,
+          "ci_hi": 2.202,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.3274,
+        "ci_lo": 0.1432,
+        "ci_hi": 0.7485,
+        "p": 0.0163,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 4.507,
+        "Q_p": 0.6084,
+        "df": 6,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.3274,
+        "ci_lo": 0.1599,
+        "ci_hi": 0.6703,
+        "p": 0.0088,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.3274,
+        "ci_lo": 0.1689,
+        "ci_hi": 0.6349,
+        "p": 0.001
+      },
+      "pm_knha_rr": {
+        "est": 0.3274,
+        "ci_lo": 0.1432,
+        "ci_hi": 0.7485,
+        "p": 0.0163,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.72,
+        "ci_lo": -3.27,
+        "ci_hi": -0.16,
+        "p": 0.0353
+      },
+      "mh_rr": {
+        "est": 0.2814,
+        "ci_lo": 0.1483,
+        "ci_hi": 0.5341,
+        "p": 0.0001
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 7,
+        "est": 0.2719,
+        "ci_lo": 0.1419,
+        "ci_hi": 0.521,
+        "p": 0.0001,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.3741,
+          "ci_lo": 0.1344,
+          "ci_hi": 1.0415,
+          "p": 0.0566
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.3147,
+          "ci_lo": 0.1216,
+          "ci_hi": 0.8143,
+          "p": 0.0261
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.3378,
+          "ci_lo": 0.1357,
+          "ci_hi": 0.8408,
+          "p": 0.0281
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.2634,
+          "ci_lo": 0.1032,
+          "ci_hi": 0.6721,
+          "p": 0.0146
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.3863,
+          "ci_lo": 0.154,
+          "ci_hi": 0.969,
+          "p": 0.0449
+        },
+        {
+          "omitted": "Movrin 2020",
+          "rr": 0.3272,
+          "ci_lo": 0.1346,
+          "ci_hi": 0.795,
+          "p": 0.0231
+        },
+        {
+          "omitted": "Inngul 2015 / Barenius 2018",
+          "rr": 0.308,
+          "ci_lo": 0.1187,
+          "ci_hi": 0.7989,
+          "p": 0.0246
+        }
+      ]
+    },
+    "ppf_postoperative_excl_barenius": {
+      "endpoint": "ppf_postoperative_excl_barenius",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 6,
+      "k_estimable": 6,
+      "excluded_double_zero": [],
+      "events_arm1": 10,
+      "n_arm1": 1191,
+      "events_arm0": 37,
+      "n_arm0": 1173,
+      "rate_arm1_pct": 0.84,
+      "rate_arm0_pct": 3.15,
+      "events_arm1_all": 10,
+      "n_arm1_all": 1191,
+      "events_arm0_all": 37,
+      "n_arm0_all": 1173,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "rr": 0.233,
+          "ci_lo": 0.067,
+          "ci_hi": 0.812,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "rr": 0.4,
+          "ci_lo": 0.079,
+          "ci_hi": 2.038,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "rr": 0.241,
+          "ci_lo": 0.027,
+          "ci_hi": 2.123,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "rr": 1.241,
+          "ci_lo": 0.212,
+          "ci_hi": 7.267,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 1,
+          "n1": 80,
+          "e0": 12,
+          "n0": 80,
+          "rr": 0.083,
+          "ci_lo": 0.011,
+          "ci_hi": 0.626,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 0,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 8.06,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.308,
+        "ci_lo": 0.1187,
+        "ci_hi": 0.7989,
+        "p": 0.0246,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 4.346,
+        "Q_p": 0.5008,
+        "df": 5,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.308,
+        "ci_lo": 0.1266,
+        "ci_hi": 0.749,
+        "p": 0.0191,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.308,
+        "ci_lo": 0.1489,
+        "ci_hi": 0.637,
+        "p": 0.0015
+      },
+      "pm_knha_rr": {
+        "est": 0.308,
+        "ci_lo": 0.1187,
+        "ci_hi": 0.7989,
+        "p": 0.0246,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.68,
+        "ci_lo": -3.47,
+        "ci_hi": 0.11,
+        "p": 0.0604
+      },
+      "mh_rr": {
+        "est": 0.261,
+        "ci_lo": 0.1295,
+        "ci_hi": 0.5261,
+        "p": 0.0002
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 6,
+        "est": 0.2533,
+        "ci_lo": 0.1248,
+        "ci_hi": 0.5139,
+        "p": 0.0001,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.3496,
+          "ci_lo": 0.0889,
+          "ci_hi": 1.3753,
+          "p": 0.1002
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.2898,
+          "ci_lo": 0.0816,
+          "ci_hi": 1.029,
+          "p": 0.0533
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.3188,
+          "ci_lo": 0.1015,
+          "ci_hi": 1.0018,
+          "p": 0.0502
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.2319,
+          "ci_lo": 0.0749,
+          "ci_hi": 0.7176,
+          "p": 0.0229
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.3743,
+          "ci_lo": 0.1241,
+          "ci_hi": 1.1289,
+          "p": 0.0688
+        },
+        {
+          "omitted": "Movrin 2020",
+          "rr": 0.3066,
+          "ci_lo": 0.1019,
+          "ci_hi": 0.923,
+          "p": 0.0408
+        }
+      ]
+    },
+    "ppf_postoperative_12m_exact": {
+      "endpoint": "ppf_postoperative_12m_exact",
+      "horizon": "12m",
+      "sparse": true,
+      "k_total": 4,
+      "k_estimable": 4,
+      "excluded_double_zero": [],
+      "events_arm1": 9,
+      "n_arm1": 1032,
+      "events_arm0": 24,
+      "n_arm0": 1014,
+      "rate_arm1_pct": 0.87,
+      "rate_arm0_pct": 2.37,
+      "events_arm1_all": 9,
+      "n_arm1_all": 1032,
+      "events_arm0_all": 24,
+      "n_arm0_all": 1014,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 3,
+          "n1": 610,
+          "e0": 13,
+          "n0": 615,
+          "rr": 0.233,
+          "ci_lo": 0.067,
+          "ci_hi": 0.812,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 5,
+          "n0": 200,
+          "rr": 0.4,
+          "ci_lo": 0.079,
+          "ci_hi": 2.038,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 1,
+          "n1": 112,
+          "e0": 4,
+          "n0": 108,
+          "rr": 0.241,
+          "ci_lo": 0.027,
+          "ci_hi": 2.123,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 2,
+          "n0": 91,
+          "rr": 1.241,
+          "ci_lo": 0.212,
+          "ci_hi": 7.267,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.3771,
+        "ci_lo": 0.1023,
+        "ci_hi": 1.3906,
+        "p": 0.0978,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 2.485,
+        "Q_p": 0.478,
+        "df": 3,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.3771,
+        "ci_lo": 0.115,
+        "ci_hi": 1.2367,
+        "p": 0.0795,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.3771,
+        "ci_lo": 0.1688,
+        "ci_hi": 0.8424,
+        "p": 0.0174
+      },
+      "pm_knha_rr": {
+        "est": 0.3771,
+        "ci_lo": 0.1023,
+        "ci_hi": 1.3906,
+        "p": 0.0978,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.55,
+        "ci_lo": -3.27,
+        "ci_hi": 0.16,
+        "p": 0.0634
+      },
+      "mh_rr": {
+        "est": 0.3598,
+        "ci_lo": 0.1666,
+        "ci_hi": 0.777,
+        "p": 0.0093
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 4,
+        "est": 0.3574,
+        "ci_lo": 0.1652,
+        "ci_hi": 0.7734,
+        "p": 0.009,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.5298,
+          "ci_lo": 0.053,
+          "ci_hi": 5.2998,
+          "p": 0.3572
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.3858,
+          "ci_lo": 0.0355,
+          "ci_hi": 4.191,
+          "p": 0.2279
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.4151,
+          "ci_lo": 0.0533,
+          "ci_hi": 3.2336,
+          "p": 0.2067
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.2765,
+          "ci_lo": 0.0381,
+          "ci_hi": 2.0042,
+          "p": 0.1079
+        }
+      ]
+    },
+    "reoperation_modern_as_reported": {
+      "endpoint": "reoperation_modern_as_reported",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 7,
+      "k_estimable": 7,
+      "excluded_double_zero": [],
+      "events_arm1": 35,
+      "n_arm1": 1245,
+      "events_arm0": 47,
+      "n_arm0": 1232,
+      "rate_arm1_pct": 2.81,
+      "rate_arm0_pct": 3.81,
+      "events_arm1_all": 35,
+      "n_arm1_all": 1245,
+      "events_arm0_all": 47,
+      "n_arm0_all": 1232,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 10,
+          "n1": 610,
+          "e0": 12,
+          "n0": 615,
+          "rr": 0.84,
+          "ci_lo": 0.366,
+          "ci_hi": 1.93,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 10,
+          "n1": 200,
+          "e0": 14,
+          "n0": 200,
+          "rr": 0.714,
+          "ci_lo": 0.325,
+          "ci_hi": 1.57,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 7,
+          "n1": 112,
+          "e0": 8,
+          "n0": 108,
+          "rr": 0.844,
+          "ci_lo": 0.317,
+          "ci_hi": 2.247,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 1,
+          "n1": 110,
+          "e0": 3,
+          "n0": 91,
+          "rr": 0.276,
+          "ci_lo": 0.029,
+          "ci_hi": 2.606,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 2,
+          "n1": 80,
+          "e0": 4,
+          "n0": 80,
+          "rr": 0.5,
+          "ci_lo": 0.094,
+          "ci_hi": 2.653,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Inngul 2015 / Barenius 2018",
+          "e1": 4,
+          "n1": 67,
+          "e0": 6,
+          "n0": 74,
+          "rr": 0.736,
+          "ci_lo": 0.217,
+          "ci_hi": 2.497,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 1,
+          "n1": 66,
+          "e0": 0,
+          "n0": 64,
+          "rr": 2.91,
+          "ci_lo": 0.121,
+          "ci_hi": 70.153,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.7481,
+        "ci_lo": 0.4377,
+        "ci_hi": 1.2784,
+        "p": 0.2332,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.829,
+        "Q_p": 0.9347,
+        "df": 6,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.7481,
+        "ci_lo": 0.5565,
+        "ci_hi": 1.0056,
+        "p": 0.0532,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.7481,
+        "ci_lo": 0.487,
+        "ci_hi": 1.1491,
+        "p": 0.185
+      },
+      "pm_knha_rr": {
+        "est": 0.7481,
+        "ci_lo": 0.4377,
+        "ci_hi": 1.2784,
+        "p": 0.2332,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -0.45,
+        "ci_lo": -1.9,
+        "ci_hi": 1,
+        "p": 0.4785
+      },
+      "mh_rr": {
+        "est": 0.7434,
+        "ci_lo": 0.4851,
+        "ci_hi": 1.1393,
+        "p": 0.1734
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 7,
+        "est": 0.7323,
+        "ci_lo": 0.4677,
+        "ci_hi": 1.1464,
+        "p": 0.173,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.7172,
+          "ci_lo": 0.3717,
+          "ci_hi": 1.3838,
+          "p": 0.2502
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.7628,
+          "ci_lo": 0.3897,
+          "ci_hi": 1.4929,
+          "p": 0.3475
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.7269,
+          "ci_lo": 0.3886,
+          "ci_hi": 1.3599,
+          "p": 0.2475
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.7769,
+          "ci_lo": 0.4378,
+          "ci_hi": 1.3786,
+          "p": 0.3092
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.7697,
+          "ci_lo": 0.4299,
+          "ci_hi": 1.3783,
+          "p": 0.3003
+        },
+        {
+          "omitted": "Inngul 2015 / Barenius 2018",
+          "rr": 0.7497,
+          "ci_lo": 0.4109,
+          "ci_hi": 1.3679,
+          "p": 0.2729
+        },
+        {
+          "omitted": "DeAngelis 2012",
+          "rr": 0.7295,
+          "ci_lo": 0.4133,
+          "ci_hi": 1.2875,
+          "p": 0.2129
+        }
+      ]
+    },
+    "reoperation_12m_exact": {
+      "endpoint": "reoperation_12m_exact",
+      "horizon": "12m",
+      "sparse": true,
+      "k_total": 4,
+      "k_estimable": 4,
+      "excluded_double_zero": [],
+      "events_arm1": 19,
+      "n_arm1": 898,
+      "events_arm0": 23,
+      "n_arm0": 878,
+      "rate_arm1_pct": 2.12,
+      "rate_arm0_pct": 2.62,
+      "events_arm1_all": 19,
+      "n_arm1_all": 898,
+      "events_arm0_all": 23,
+      "n_arm0_all": 878,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 10,
+          "n1": 610,
+          "e0": 12,
+          "n0": 615,
+          "rr": 0.84,
+          "ci_lo": 0.366,
+          "ci_hi": 1.93,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 7,
+          "n1": 112,
+          "e0": 8,
+          "n0": 108,
+          "rr": 0.844,
+          "ci_lo": 0.317,
+          "ci_hi": 2.247,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 1,
+          "n1": 110,
+          "e0": 3,
+          "n0": 91,
+          "rr": 0.276,
+          "ci_lo": 0.029,
+          "ci_hi": 2.606,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "DeAngelis 2012",
+          "e1": 1,
+          "n1": 66,
+          "e0": 0,
+          "n0": 64,
+          "rr": 2.91,
+          "ci_lo": 0.121,
+          "ci_hi": 70.153,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8124,
+        "ci_lo": 0.3071,
+        "ci_hi": 2.1493,
+        "p": 0.5454,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.519,
+        "Q_p": 0.678,
+        "df": 3,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.8124,
+        "ci_lo": 0.4066,
+        "ci_hi": 1.6232,
+        "p": 0.4099,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.8124,
+        "ci_lo": 0.4462,
+        "ci_hi": 1.479,
+        "p": 0.4967
+      },
+      "pm_knha_rr": {
+        "est": 0.8124,
+        "ci_lo": 0.3071,
+        "ci_hi": 2.1493,
+        "p": 0.5454,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -0.21,
+        "ci_lo": -2.22,
+        "ci_hi": 1.8,
+        "p": 0.762
+      },
+      "mh_rr": {
+        "est": 0.8043,
+        "ci_lo": 0.4437,
+        "ci_hi": 1.4579,
+        "p": 0.4729
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 4,
+        "est": 0.7971,
+        "ci_lo": 0.4292,
+        "ci_hi": 1.4802,
+        "p": 0.4727,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.7834,
+          "ci_lo": 0.1176,
+          "ci_hi": 5.2205,
+          "p": 0.6354
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.7941,
+          "ci_lo": 0.1506,
+          "ci_hi": 4.1891,
+          "p": 0.6115
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 0.8825,
+          "ci_lo": 0.2254,
+          "ci_hi": 3.455,
+          "p": 0.7315
+        },
+        {
+          "omitted": "DeAngelis 2012",
+          "rr": 0.7751,
+          "ci_lo": 0.2031,
+          "ci_hi": 2.9584,
+          "p": 0.4992
+        }
+      ]
+    },
+    "dislocation_modern": {
+      "endpoint": "dislocation_modern",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 6,
+      "k_estimable": 6,
+      "excluded_double_zero": [],
+      "events_arm1": 19,
+      "n_arm1": 1191,
+      "events_arm0": 18,
+      "n_arm0": 1173,
+      "rate_arm1_pct": 1.6,
+      "rate_arm0_pct": 1.53,
+      "events_arm1_all": 19,
+      "n_arm1_all": 1191,
+      "events_arm0_all": 18,
+      "n_arm0_all": 1173,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 5,
+          "n1": 610,
+          "e0": 5,
+          "n0": 615,
+          "rr": 1.008,
+          "ci_lo": 0.293,
+          "ci_hi": 3.465,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 2,
+          "n1": 200,
+          "e0": 2,
+          "n0": 200,
+          "rr": 1,
+          "ci_lo": 0.142,
+          "ci_hi": 7.03,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Figved 2009 / Langslet 2014",
+          "e1": 5,
+          "n1": 112,
+          "e0": 5,
+          "n0": 108,
+          "rr": 0.964,
+          "ci_lo": 0.287,
+          "ci_hi": 3.237,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 3,
+          "n1": 110,
+          "e0": 5,
+          "n0": 91,
+          "rr": 0.496,
+          "ci_lo": 0.122,
+          "ci_hi": 2.021,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Taylor 2012",
+          "e1": 2,
+          "n1": 80,
+          "e0": 0,
+          "n0": 80,
+          "rr": 5,
+          "ci_lo": 0.244,
+          "ci_hi": 102.529,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Movrin 2020",
+          "e1": 2,
+          "n1": 79,
+          "e0": 1,
+          "n0": 79,
+          "rr": 2,
+          "ci_lo": 0.185,
+          "ci_hi": 21.612,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.9688,
+        "ci_lo": 0.4151,
+        "ci_hi": 2.2612,
+        "p": 0.9271,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 2.367,
+        "Q_p": 0.7964,
+        "df": 5,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.9688,
+        "ci_lo": 0.5407,
+        "ci_hi": 1.7357,
+        "p": 0.8942,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.9688,
+        "ci_lo": 0.5076,
+        "ci_hi": 1.8488,
+        "p": 0.9234
+      },
+      "pm_knha_rr": {
+        "est": 0.9688,
+        "ci_lo": 0.4151,
+        "ci_hi": 2.2612,
+        "p": 0.9271,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.13,
+        "ci_lo": -0.95,
+        "ci_hi": 1.22,
+        "p": 0.7629
+      },
+      "mh_rr": {
+        "est": 1.0055,
+        "ci_lo": 0.5342,
+        "ci_hi": 1.8926,
+        "p": 0.9863
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 6,
+        "est": 1.0057,
+        "ci_lo": 0.523,
+        "ci_hi": 1.9339,
+        "p": 0.9863,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 0.9543,
+          "ci_lo": 0.3259,
+          "ci_hi": 2.7947,
+          "p": 0.9096
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 0.965,
+          "ci_lo": 0.3657,
+          "ci_hi": 2.5464,
+          "p": 0.9237
+        },
+        {
+          "omitted": "Figved 2009 / Langslet 2014",
+          "rr": 0.9706,
+          "ci_lo": 0.3288,
+          "ci_hi": 2.8652,
+          "p": 0.9426
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 1.1595,
+          "ci_lo": 0.4135,
+          "ci_hi": 3.2519,
+          "p": 0.7106
+        },
+        {
+          "omitted": "Taylor 2012",
+          "rr": 0.8954,
+          "ci_lo": 0.3508,
+          "ci_hi": 2.2859,
+          "p": 0.7599
+        },
+        {
+          "omitted": "Movrin 2020",
+          "rr": 0.9145,
+          "ci_lo": 0.3532,
+          "ci_hi": 2.3675,
+          "p": 0.807
+        }
+      ]
+    },
+    "pe_modern": {
+      "endpoint": "pe_modern",
+      "horizon": "12m",
+      "sparse": true,
+      "k_total": 4,
+      "k_estimable": 3,
+      "excluded_double_zero": [
+        "Figved 2009 / Langslet 2014"
+      ],
+      "events_arm1": 12,
+      "n_arm1": 920,
+      "events_arm0": 3,
+      "n_arm0": 906,
+      "rate_arm1_pct": 1.3,
+      "rate_arm0_pct": 0.33,
+      "events_arm1_all": 12,
+      "n_arm1_all": 1032,
+      "events_arm0_all": 3,
+      "n_arm0_all": 1014,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 5,
+          "n1": 610,
+          "e0": 2,
+          "n0": 615,
+          "rr": 2.52,
+          "ci_lo": 0.491,
+          "ci_hi": 12.942,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 1,
+          "n1": 200,
+          "e0": 0,
+          "n0": 200,
+          "rr": 3,
+          "ci_lo": 0.123,
+          "ci_hi": 73.204,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 6,
+          "n1": 110,
+          "e0": 1,
+          "n0": 91,
+          "rr": 4.964,
+          "ci_lo": 0.609,
+          "ci_hi": 40.481,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.2329,
+        "ci_hi": 44.5002,
+        "p": 0.1955,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.251,
+        "Q_p": 0.8819,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 3.2191,
+        "ci_lo": 1.2688,
+        "ci_hi": 8.1672,
+        "p": 0.0326,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.9731,
+        "ci_hi": 10.6493,
+        "p": 0.0555
+      },
+      "pm_knha_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.2329,
+        "ci_hi": 44.5002,
+        "p": 0.1955,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.57,
+        "ci_lo": -1.05,
+        "ci_hi": 2.2,
+        "p": 0.2693
+      },
+      "reml_knha_rd_all_pp": {
+        "k": 4,
+        "est": 0.2,
+        "ci_lo": -0.61,
+        "ci_hi": 1.01,
+        "p": 0.4886
+      },
+      "mh_rr": {
+        "est": 3.7109,
+        "ci_lo": 1.0447,
+        "ci_hi": 13.1821,
+        "p": 0.0426
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 3.7623,
+        "ci_lo": 1.0532,
+        "ci_hi": 13.4394,
+        "p": 0.0414,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 4.2646,
+          "ci_lo": 0,
+          "ci_hi": 370153.9864,
+          "p": 0.352
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 3.2563,
+          "ci_lo": 0.0008,
+          "ci_hi": 13979.4602,
+          "p": 0.3238
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 2.6134,
+          "ci_lo": 0.0002,
+          "ci_hi": 32883.5864,
+          "p": 0.4191
+        }
+      ]
+    }
+  },
+  "track_b": {
+    "mortality_12m_modern_exact": {
+      "endpoint": "mortality_12m_modern_exact",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 6,
+      "k_estimable": 6,
+      "excluded_double_zero": [],
+      "events_arm1": 38,
+      "n_arm1": 369,
+      "events_arm0": 40,
+      "n_arm0": 392,
+      "rate_arm1_pct": 10.3,
+      "rate_arm0_pct": 10.2,
+      "events_arm1_all": 38,
+      "n_arm1_all": 369,
+      "events_arm0_all": 40,
+      "n_arm0_all": 392,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 16,
+          "n1": 115,
+          "e0": 18,
+          "n0": 137,
+          "rr": 1.059,
+          "ci_lo": 0.566,
+          "ci_hi": 1.981,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 4,
+          "n1": 69,
+          "e0": 6,
+          "n0": 69,
+          "rr": 0.667,
+          "ci_lo": 0.197,
+          "ci_hi": 2.259,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 4,
+          "n1": 60,
+          "e0": 3,
+          "n0": 60,
+          "rr": 1.333,
+          "ci_lo": 0.312,
+          "ci_hi": 5.704,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2019/2023",
+          "e1": 4,
+          "n1": 52,
+          "e0": 2,
+          "n0": 53,
+          "rr": 2.038,
+          "ci_lo": 0.39,
+          "ci_hi": 10.654,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 6,
+          "n1": 43,
+          "e0": 6,
+          "n0": 43,
+          "rr": 1,
+          "ci_lo": 0.35,
+          "ci_hi": 2.857,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Iorio 2019 (Dual-Mobility THA)",
+          "e1": 4,
+          "n1": 30,
+          "e0": 5,
+          "n0": 30,
+          "rr": 0.8,
+          "ci_lo": 0.238,
+          "ci_hi": 2.692,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.0213,
+        "ci_lo": 0.5881,
+        "ci_hi": 1.7734,
+        "p": 0.9257,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.439,
+        "Q_p": 0.92,
+        "df": 5,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.0213,
+        "ci_lo": 0.7595,
+        "ci_hi": 1.3732,
+        "p": 0.8622,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.0213,
+        "ci_lo": 0.6705,
+        "ci_hi": 1.5556,
+        "p": 0.9219
+      },
+      "pm_knha_rr": {
+        "est": 1.0213,
+        "ci_lo": 0.5881,
+        "ci_hi": 1.7734,
+        "p": 0.9257,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.57,
+        "ci_lo": -4.7,
+        "ci_hi": 5.84,
+        "p": 0.7931
+      },
+      "mh_rr": {
+        "est": 1.0267,
+        "ci_lo": 0.6762,
+        "ci_hi": 1.5588,
+        "p": 0.9016
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 6,
+        "est": 1.0303,
+        "ci_lo": 0.6421,
+        "ci_hi": 1.6531,
+        "p": 0.9015,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "van den Bekerom 2010 / Tol 2017",
+          "rr": 0.9913,
+          "ci_lo": 0.4432,
+          "ci_hi": 2.217,
+          "p": 0.9773
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 1.0818,
+          "ci_lo": 0.5733,
+          "ci_hi": 2.0414,
+          "p": 0.7484
+        },
+        {
+          "omitted": "Blomfeldt 2007 / Hedbeck 2011",
+          "rr": 0.9967,
+          "ci_lo": 0.5347,
+          "ci_hi": 1.8578,
+          "p": 0.9888
+        },
+        {
+          "omitted": "Parker 2019/2023",
+          "rr": 0.9736,
+          "ci_lo": 0.5256,
+          "ci_hi": 1.8032,
+          "p": 0.9097
+        },
+        {
+          "omitted": "Mouzopoulos 2008",
+          "rr": 1.0254,
+          "ci_lo": 0.535,
+          "ci_hi": 1.9654,
+          "p": 0.9199
+        },
+        {
+          "omitted": "Iorio 2019 (Dual-Mobility THA)",
+          "rr": 1.0559,
+          "ci_lo": 0.5593,
+          "ci_hi": 1.9936,
+          "p": 0.8238
+        }
+      ]
+    },
+    "mortality_24m_modern_published": {
+      "endpoint": "mortality_24m_modern_published",
+      "horizon": "24m",
+      "sparse": false,
+      "k_total": 3,
+      "k_estimable": 3,
+      "excluded_double_zero": [],
+      "events_arm1": 113,
+      "n_arm1": 847,
+      "events_arm0": 108,
+      "n_arm0": 852,
+      "rate_arm1_pct": 13.34,
+      "rate_arm0_pct": 12.68,
+      "events_arm1_all": 113,
+      "n_arm1_all": 847,
+      "events_arm0_all": 108,
+      "n_arm0_all": 852,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 103,
+          "n1": 718,
+          "e0": 95,
+          "n0": 723,
+          "rr": 1.092,
+          "ci_lo": 0.843,
+          "ci_hi": 1.414,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 9,
+          "n0": 69,
+          "rr": 0.667,
+          "ci_lo": 0.251,
+          "ci_hi": 1.772,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 4,
+          "n1": 60,
+          "e0": 4,
+          "n0": 60,
+          "rr": 1,
+          "ci_lo": 0.262,
+          "ci_hi": 3.815,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.055,
+        "ci_lo": 0.6147,
+        "ci_hi": 1.8108,
+        "p": 0.7111,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.92,
+        "Q_p": 0.6312,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.055,
+        "ci_lo": 0.7314,
+        "ci_hi": 1.522,
+        "p": 0.5936,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.055,
+        "ci_lo": 0.8249,
+        "ci_hi": 1.3494,
+        "p": 0.6696
+      },
+      "pm_knha_rr": {
+        "est": 1.055,
+        "ci_lo": 0.6147,
+        "ci_hi": 1.8108,
+        "p": 0.7111,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.54,
+        "ci_lo": -6.36,
+        "ci_hi": 7.45,
+        "p": 0.7672
+      },
+      "mh_rr": {
+        "est": 1.0528,
+        "ci_lo": 0.8235,
+        "ci_hi": 1.346,
+        "p": 0.6813
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 1.0612,
+        "ci_lo": 0.7994,
+        "ci_hi": 1.4086,
+        "p": 0.6812,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 0.7676,
+          "ci_lo": 0.0046,
+          "ci_hi": 128.2602,
+          "p": 0.6302
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 1.0883,
+          "ci_lo": 0.2094,
+          "ci_hi": 5.6575,
+          "p": 0.632
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 1.057,
+          "ci_lo": 0.2086,
+          "ci_hi": 5.3569,
+          "p": 0.7393
+        }
+      ]
+    },
+    "mortality_4y_modern_published": {
+      "endpoint": "mortality_4y_modern_published",
+      "horizon": "48m",
+      "sparse": false,
+      "k_total": 3,
+      "k_estimable": 3,
+      "excluded_double_zero": [],
+      "events_arm1": 47,
+      "n_arm1": 163,
+      "events_arm0": 41,
+      "n_arm0": 163,
+      "rate_arm1_pct": 28.83,
+      "rate_arm0_pct": 25.15,
+      "events_arm1_all": 47,
+      "n_arm1_all": 163,
+      "events_arm0_all": 41,
+      "n_arm0_all": 163,
+      "studies": [
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 15,
+          "n1": 60,
+          "e0": 14,
+          "n0": 60,
+          "rr": 1.071,
+          "ci_lo": 0.568,
+          "ci_hi": 2.021,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 17,
+          "n1": 60,
+          "e0": 14,
+          "n0": 60,
+          "rr": 1.214,
+          "ci_lo": 0.66,
+          "ci_hi": 2.235,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 15,
+          "n1": 43,
+          "e0": 13,
+          "n0": 43,
+          "rr": 1.154,
+          "ci_lo": 0.627,
+          "ci_hi": 2.125,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.147,
+        "ci_lo": 0.524,
+        "ci_hi": 2.5106,
+        "p": 0.53,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.078,
+        "Q_p": 0.9616,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.147,
+        "ci_lo": 0.9823,
+        "ci_hi": 1.3392,
+        "p": 0.0626,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.147,
+        "ci_lo": 0.8027,
+        "ci_hi": 1.6388,
+        "p": 0.4514
+      },
+      "pm_knha_rr": {
+        "est": 1.147,
+        "ci_lo": 0.524,
+        "ci_hi": 2.5106,
+        "p": 0.53,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 3.62,
+        "ci_lo": -17.4,
+        "ci_hi": 24.64,
+        "p": 0.5363
+      },
+      "mh_rr": {
+        "est": 1.1463,
+        "ci_lo": 0.802,
+        "ci_hi": 1.6385,
+        "p": 0.4536
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 1.207,
+        "ci_lo": 0.7384,
+        "ci_hi": 1.9729,
+        "p": 0.4531,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 1.1837,
+          "ci_lo": 0.0721,
+          "ci_hi": 19.4311,
+          "p": 0.5839
+        },
+        {
+          "omitted": "Blomfeldt 2007 / Hedbeck 2011",
+          "rr": 1.1134,
+          "ci_lo": 0.0643,
+          "ci_hi": 19.2907,
+          "p": 0.7158
+        },
+        {
+          "omitted": "Mouzopoulos 2008",
+          "rr": 1.1434,
+          "ci_lo": 0.0661,
+          "ci_hi": 19.7856,
+          "p": 0.6572
+        }
+      ]
+    },
+    "mortality_5y_modern_published": {
+      "endpoint": "mortality_5y_modern_published",
+      "horizon": "60m",
+      "sparse": false,
+      "k_total": 2,
+      "k_estimable": 2,
+      "excluded_double_zero": [],
+      "events_arm1": 76,
+      "n_arm1": 153,
+      "events_arm0": 68,
+      "n_arm0": 175,
+      "rate_arm1_pct": 49.67,
+      "rate_arm0_pct": 38.86,
+      "events_arm1_all": 76,
+      "n_arm1_all": 153,
+      "events_arm0_all": 68,
+      "n_arm0_all": 175,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 71,
+          "n1": 115,
+          "e0": 61,
+          "n0": 137,
+          "rr": 1.387,
+          "ci_lo": 1.095,
+          "ci_hi": 1.755,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 5,
+          "n1": 38,
+          "e0": 7,
+          "n0": 38,
+          "rr": 0.714,
+          "ci_lo": 0.248,
+          "ci_hi": 2.053,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.2251,
+        "ci_lo": 0.0459,
+        "ci_hi": 32.6891,
+        "p": 0.5761,
+        "tau2": 0.0676,
+        "I2": 30.75,
+        "Q": 1.444,
+        "Q_p": 0.2295,
+        "df": 1,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.2251,
+        "ci_lo": 0.0459,
+        "ci_hi": 32.6891,
+        "p": 0.5761,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.2251,
+        "ci_lo": 0.7382,
+        "ci_hi": 2.0332,
+        "p": 0.4321
+      },
+      "pm_knha_rr": {
+        "est": 1.2251,
+        "ci_lo": 0.0459,
+        "ci_hi": 32.6918,
+        "p": 0.5761,
+        "tau2": 0.0676,
+        "I2": 30.75
+      },
+      "reml_knha_rd_pp": {
+        "est": 6.67,
+        "ci_lo": -135.86,
+        "ci_hi": 149.19,
+        "p": 0.6586
+      },
+      "mh_rr": {
+        "est": 1.3115,
+        "ci_lo": 1.0396,
+        "ci_hi": 1.6546,
+        "p": 0.0222
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 2,
+        "est": 1.7217,
+        "ci_lo": 1.0803,
+        "ci_hi": 2.7439,
+        "p": 0.0223,
+        "tau2": 0
+      }
+    },
+    "mortality_9y_baker": {
+      "endpoint": "mortality_9y_baker",
+      "horizon": "108m",
+      "sparse": false,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 13,
+      "n_arm1": 40,
+      "events_arm0": 21,
+      "n_arm0": 41,
+      "rate_arm1_pct": 32.5,
+      "rate_arm0_pct": 51.22,
+      "events_arm1_all": 13,
+      "n_arm1_all": 40,
+      "events_arm0_all": 21,
+      "n_arm0_all": 41,
+      "studies": [
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 13,
+          "n1": 40,
+          "e0": 21,
+          "n0": 41,
+          "rr": 0.635,
+          "ci_lo": 0.371,
+          "ci_hi": 1.086,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.6345,
+        "ci_lo": 0.3708,
+        "ci_hi": 1.0859,
+        "p": 0.097,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": -18.72,
+        "ci_lo": -39.81,
+        "ci_hi": 2.37,
+        "p": 0.0819
+      },
+      "mh_rr": {
+        "est": 0.6345,
+        "ci_lo": 0.3708,
+        "ci_hi": 1.0859,
+        "p": 0.097
+      }
+    },
+    "mortality_10y_hope": {
+      "endpoint": "mortality_10y_hope",
+      "horizon": "120m",
+      "sparse": false,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 33,
+      "n_arm1": 60,
+      "events_arm0": 37,
+      "n_arm0": 60,
+      "rate_arm1_pct": 55,
+      "rate_arm0_pct": 61.67,
+      "events_arm1_all": 33,
+      "n_arm1_all": 60,
+      "events_arm0_all": 37,
+      "n_arm0_all": 60,
+      "studies": [
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 33,
+          "n1": 60,
+          "e0": 37,
+          "n0": 60,
+          "rr": 0.892,
+          "ci_lo": 0.658,
+          "ci_hi": 1.208,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.8919,
+        "ci_lo": 0.6583,
+        "ci_hi": 1.2083,
+        "p": 0.4602,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": -6.67,
+        "ci_lo": -24.27,
+        "ci_hi": 10.93,
+        "p": 0.4579
+      },
+      "mh_rr": {
+        "est": 0.8919,
+        "ci_lo": 0.6583,
+        "ci_hi": 1.2083,
+        "p": 0.4602
+      }
+    },
+    "reoperation_12m_exact": {
+      "endpoint": "reoperation_12m_exact",
+      "horizon": "12m",
+      "sparse": true,
+      "k_total": 2,
+      "k_estimable": 2,
+      "excluded_double_zero": [],
+      "events_arm1": 4,
+      "n_arm1": 82,
+      "events_arm0": 3,
+      "n_arm0": 83,
+      "rate_arm1_pct": 4.88,
+      "rate_arm0_pct": 3.61,
+      "events_arm1_all": 4,
+      "n_arm1_all": 82,
+      "events_arm0_all": 3,
+      "n_arm0_all": 83,
+      "studies": [
+        {
+          "trial": "Parker 2019/2023",
+          "e1": 4,
+          "n1": 52,
+          "e0": 2,
+          "n0": 53,
+          "rr": 2.038,
+          "ci_lo": 0.39,
+          "ci_hi": 10.654,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Iorio 2019 (Dual-Mobility THA)",
+          "e1": 0,
+          "n1": 30,
+          "e0": 1,
+          "n0": 30,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 7.87,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.3816,
+        "ci_lo": 0.0001,
+        "ci_hi": 18452.6485,
+        "p": 0.7402,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.989,
+        "Q_p": 0.3199,
+        "df": 1,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.3816,
+        "ci_lo": 0.0001,
+        "ci_hi": 17546.7955,
+        "p": 0.739,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.3816,
+        "ci_lo": 0.3191,
+        "ci_hi": 5.9809,
+        "p": 0.6655
+      },
+      "pm_knha_rr": {
+        "est": 1.3816,
+        "ci_lo": 0.0001,
+        "ci_hi": 18452.6485,
+        "p": 0.7402,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -0.38,
+        "ci_lo": -45.65,
+        "ci_hi": 44.89,
+        "p": 0.9322
+      },
+      "mh_rr": {
+        "est": 1.3546,
+        "ci_lo": 0.3141,
+        "ci_hi": 5.8427,
+        "p": 0.684
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 2,
+        "est": 1.3776,
+        "ci_lo": 0.2965,
+        "ci_hi": 6.4018,
+        "p": 0.6827,
+        "tau2": 0
+      }
+    },
+    "reoperation_24m_exact": {
+      "endpoint": "reoperation_24m_exact",
+      "horizon": "24m",
+      "sparse": true,
+      "k_total": 5,
+      "k_estimable": 5,
+      "excluded_double_zero": [],
+      "events_arm1": 64,
+      "n_arm1": 884,
+      "events_arm0": 69,
+      "n_arm0": 895,
+      "rate_arm1_pct": 7.24,
+      "rate_arm0_pct": 7.71,
+      "events_arm1_all": 64,
+      "n_arm1_all": 884,
+      "events_arm0_all": 69,
+      "n_arm0_all": 895,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 57,
+          "n1": 718,
+          "e0": 60,
+          "n0": 723,
+          "rr": 0.957,
+          "ci_lo": 0.676,
+          "ci_hi": 1.354,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 5,
+          "n0": 69,
+          "rr": 1.2,
+          "ci_lo": 0.384,
+          "ci_hi": 3.748,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 1,
+          "n1": 60,
+          "e0": 2,
+          "n0": 60,
+          "rr": 0.5,
+          "ci_lo": 0.047,
+          "ci_hi": 5.368,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 0,
+          "n1": 17,
+          "e0": 1,
+          "n0": 23,
+          "rr": 0.444,
+          "ci_lo": 0.019,
+          "ci_hi": 10.286,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Sonaje 2018",
+          "e1": 0,
+          "n1": 20,
+          "e0": 1,
+          "n0": 20,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 7.724,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.944,
+        "ci_lo": 0.5952,
+        "ci_hi": 1.4973,
+        "p": 0.7463,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.094,
+        "Q_p": 0.8953,
+        "df": 4,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.944,
+        "ci_lo": 0.7417,
+        "ci_hi": 1.2015,
+        "p": 0.5437,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.944,
+        "ci_lo": 0.6817,
+        "ci_hi": 1.3074,
+        "p": 0.7289
+      },
+      "pm_knha_rr": {
+        "est": 0.944,
+        "ci_lo": 0.5952,
+        "ci_hi": 1.4973,
+        "p": 0.7463,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -1.02,
+        "ci_lo": -4.22,
+        "ci_hi": 2.19,
+        "p": 0.4286
+      },
+      "mh_rr": {
+        "est": 0.9353,
+        "ci_lo": 0.6745,
+        "ci_hi": 1.2968,
+        "p": 0.6882
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 5,
+        "est": 0.93,
+        "ci_lo": 0.6524,
+        "ci_hi": 1.3256,
+        "p": 0.6881,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 0.8583,
+          "ci_lo": 0.1889,
+          "ci_hi": 3.899,
+          "p": 0.7691
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 0.9241,
+          "ci_lo": 0.5322,
+          "ci_hi": 1.6045,
+          "p": 0.6798
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 0.9556,
+          "ci_lo": 0.5604,
+          "ci_hi": 1.6296,
+          "p": 0.8042
+        },
+        {
+          "omitted": "Macaulay 2008",
+          "rr": 0.9518,
+          "ci_lo": 0.5594,
+          "ci_hi": 1.6196,
+          "p": 0.7867
+        },
+        {
+          "omitted": "Sonaje 2018",
+          "rr": 0.9548,
+          "ci_lo": 0.5611,
+          "ci_hi": 1.6246,
+          "p": 0.7997
+        }
+      ]
+    },
+    "reoperation_24m_rct_only": {
+      "endpoint": "reoperation_24m_rct_only",
+      "horizon": "24m",
+      "sparse": true,
+      "k_total": 4,
+      "k_estimable": 4,
+      "excluded_double_zero": [],
+      "events_arm1": 64,
+      "n_arm1": 864,
+      "events_arm0": 68,
+      "n_arm0": 875,
+      "rate_arm1_pct": 7.41,
+      "rate_arm0_pct": 7.77,
+      "events_arm1_all": 64,
+      "n_arm1_all": 864,
+      "events_arm0_all": 68,
+      "n_arm0_all": 875,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 57,
+          "n1": 718,
+          "e0": 60,
+          "n0": 723,
+          "rr": 0.957,
+          "ci_lo": 0.676,
+          "ci_hi": 1.354,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 6,
+          "n1": 69,
+          "e0": 5,
+          "n0": 69,
+          "rr": 1.2,
+          "ci_lo": 0.384,
+          "ci_hi": 3.748,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 1,
+          "n1": 60,
+          "e0": 2,
+          "n0": 60,
+          "rr": 0.5,
+          "ci_lo": 0.047,
+          "ci_hi": 5.368,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 0,
+          "n1": 17,
+          "e0": 1,
+          "n0": 23,
+          "rr": 0.444,
+          "ci_lo": 0.019,
+          "ci_hi": 10.286,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.9548,
+        "ci_lo": 0.5611,
+        "ci_hi": 1.6246,
+        "p": 0.7997,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.668,
+        "Q_p": 0.8808,
+        "df": 3,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.9548,
+        "ci_lo": 0.743,
+        "ci_hi": 1.2269,
+        "p": 0.5982,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.9548,
+        "ci_lo": 0.6882,
+        "ci_hi": 1.3246,
+        "p": 0.7817
+      },
+      "pm_knha_rr": {
+        "est": 0.9548,
+        "ci_lo": 0.5611,
+        "ci_hi": 1.6246,
+        "p": 0.7997,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -0.78,
+        "ci_lo": -4.56,
+        "ci_hi": 3,
+        "p": 0.5589
+      },
+      "mh_rr": {
+        "est": 0.9491,
+        "ci_lo": 0.6837,
+        "ci_hi": 1.3174,
+        "p": 0.7548
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 4,
+        "est": 0.9449,
+        "ci_lo": 0.662,
+        "ci_hi": 1.3486,
+        "p": 0.7547,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 0.9403,
+          "ci_lo": 0.1103,
+          "ci_hi": 8.0133,
+          "p": 0.9129
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 0.9353,
+          "ci_lo": 0.4417,
+          "ci_hi": 1.9807,
+          "p": 0.7383
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 0.9668,
+          "ci_lo": 0.468,
+          "ci_hi": 1.9974,
+          "p": 0.8599
+        },
+        {
+          "omitted": "Macaulay 2008",
+          "rr": 0.9628,
+          "ci_lo": 0.4674,
+          "ci_hi": 1.9832,
+          "p": 0.8424
+        }
+      ]
+    },
+    "reoperation_4y_exact": {
+      "endpoint": "reoperation_4y_exact",
+      "horizon": "48m",
+      "sparse": true,
+      "k_total": 2,
+      "k_estimable": 2,
+      "excluded_double_zero": [],
+      "events_arm1": 3,
+      "n_arm1": 82,
+      "events_arm0": 9,
+      "n_arm0": 93,
+      "rate_arm1_pct": 3.66,
+      "rate_arm0_pct": 9.68,
+      "events_arm1_all": 3,
+      "n_arm1_all": 82,
+      "events_arm0_all": 9,
+      "n_arm0_all": 93,
+      "studies": [
+        {
+          "trial": "Dorr 1986",
+          "e1": 2,
+          "n1": 39,
+          "e0": 4,
+          "n0": 50,
+          "rr": 0.641,
+          "ci_lo": 0.124,
+          "ci_hi": 3.321,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 1,
+          "n1": 43,
+          "e0": 5,
+          "n0": 43,
+          "rr": 0.2,
+          "ci_lo": 0.024,
+          "ci_hi": 1.641,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.4122,
+        "ci_lo": 0.0001,
+        "ci_hi": 1837.8305,
+        "p": 0.4081,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.73,
+        "Q_p": 0.3928,
+        "df": 1,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 0.4122,
+        "ci_lo": 0.0003,
+        "ci_hi": 541.3316,
+        "p": 0.3614,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 0.4122,
+        "ci_lo": 0.1128,
+        "ci_hi": 1.5066,
+        "p": 0.1802
+      },
+      "pm_knha_rr": {
+        "est": 0.4122,
+        "ci_lo": 0.0001,
+        "ci_hi": 1837.8305,
+        "p": 0.4081,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": -5.97,
+        "ci_lo": -53.65,
+        "ci_hi": 41.7,
+        "p": 0.357
+      },
+      "mh_rr": {
+        "est": 0.3818,
+        "ci_lo": 0.1089,
+        "ci_hi": 1.3386,
+        "p": 0.1325
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 2,
+        "est": 0.3523,
+        "ci_lo": 0.0918,
+        "ci_hi": 1.3514,
+        "p": 0.1283,
+        "tau2": 0
+      }
+    },
+    "reoperation_5y_exact": {
+      "endpoint": "reoperation_5y_exact",
+      "horizon": "60m",
+      "sparse": true,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 2,
+      "n_arm1": 115,
+      "events_arm0": 6,
+      "n_arm0": 137,
+      "rate_arm1_pct": 1.74,
+      "rate_arm0_pct": 4.38,
+      "events_arm1_all": 2,
+      "n_arm1_all": 115,
+      "events_arm0_all": 6,
+      "n_arm0_all": 137,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 2,
+          "n1": 115,
+          "e0": 6,
+          "n0": 137,
+          "rr": 0.397,
+          "ci_lo": 0.082,
+          "ci_hi": 1.93,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.3971,
+        "ci_lo": 0.0817,
+        "ci_hi": 1.9298,
+        "p": 0.2522,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": -2.64,
+        "ci_lo": -6.82,
+        "ci_hi": 1.54,
+        "p": 0.2154
+      },
+      "mh_rr": {
+        "est": 0.3971,
+        "ci_lo": 0.0817,
+        "ci_hi": 1.9298,
+        "p": 0.2522
+      }
+    },
+    "reoperation_9y_baker": {
+      "endpoint": "reoperation_9y_baker",
+      "horizon": "108m",
+      "sparse": true,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 1,
+      "n_arm1": 40,
+      "events_arm0": 4,
+      "n_arm0": 41,
+      "rate_arm1_pct": 2.5,
+      "rate_arm0_pct": 9.76,
+      "events_arm1_all": 1,
+      "n_arm1_all": 40,
+      "events_arm0_all": 4,
+      "n_arm0_all": 41,
+      "studies": [
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 1,
+          "n1": 40,
+          "e0": 4,
+          "n0": 41,
+          "rr": 0.256,
+          "ci_lo": 0.03,
+          "ci_hi": 2.195,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 0.2563,
+        "ci_lo": 0.0299,
+        "ci_hi": 2.1945,
+        "p": 0.214,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": -7.26,
+        "ci_lo": -17.55,
+        "ci_hi": 3.03,
+        "p": 0.167
+      },
+      "mh_rr": {
+        "est": 0.2563,
+        "ci_lo": 0.0299,
+        "ci_hi": 2.1945,
+        "p": 0.214
+      }
+    },
+    "dislocation_conventional_tha": {
+      "endpoint": "dislocation_conventional_tha",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 10,
+      "k_estimable": 8,
+      "excluded_double_zero": [
+        "Blomfeldt 2007 / Hedbeck 2011",
+        "Sharma 2016"
+      ],
+      "events_arm1": 57,
+      "n_arm1": 1096,
+      "events_arm0": 22,
+      "n_arm0": 1141,
+      "rate_arm1_pct": 5.2,
+      "rate_arm0_pct": 1.93,
+      "events_arm1_all": 57,
+      "n_arm1_all": 1196,
+      "events_arm0_all": 22,
+      "n_arm0_all": 1241,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "rr": 2.014,
+          "ci_lo": 1.136,
+          "ci_hi": 3.572,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 8,
+          "n1": 115,
+          "e0": 0,
+          "n0": 137,
+          "rr": 20.224,
+          "ci_lo": 1.18,
+          "ci_hi": 346.658,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "rr": 1.5,
+          "ci_lo": 0.259,
+          "ci_hi": 8.7,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 8.023,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Dorr 1986",
+          "e1": 7,
+          "n1": 39,
+          "e0": 2,
+          "n0": 50,
+          "rr": 4.487,
+          "ci_lo": 0.987,
+          "ci_hi": 20.407,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 3,
+          "n1": 40,
+          "e0": 0,
+          "n0": 41,
+          "rr": 7.171,
+          "ci_lo": 0.382,
+          "ci_hi": 134.53,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 1,
+          "n1": 38,
+          "e0": 0,
+          "n0": 38,
+          "rr": 3,
+          "ci_lo": 0.126,
+          "ci_hi": 71.4,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 1,
+          "n1": 17,
+          "e0": 0,
+          "n0": 23,
+          "rr": 4,
+          "ci_lo": 0.173,
+          "ci_hi": 92.575,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 2.3221,
+        "ci_lo": 1.3018,
+        "ci_hi": 4.1422,
+        "p": 0.0108,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 5.569,
+        "Q_p": 0.5909,
+        "df": 7,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 2.3221,
+        "ci_lo": 1.3858,
+        "ci_hi": 3.8911,
+        "p": 0.0062,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 2.3221,
+        "ci_lo": 1.4373,
+        "ci_hi": 3.7516,
+        "p": 0.0006
+      },
+      "pm_knha_rr": {
+        "est": 2.3221,
+        "ci_lo": 1.3018,
+        "ci_hi": 4.1422,
+        "p": 0.0108,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 3.2,
+        "ci_lo": -0.06,
+        "ci_hi": 6.46,
+        "p": 0.0534
+      },
+      "reml_knha_rd_all_pp": {
+        "k": 10,
+        "est": 1.82,
+        "ci_lo": -0.53,
+        "ci_hi": 4.18,
+        "p": 0.1136
+      },
+      "mh_rr": {
+        "est": 2.7136,
+        "ci_lo": 1.6803,
+        "ci_hi": 4.3823,
+        "p": 0
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 8,
+        "est": 3.2698,
+        "ci_lo": 1.2923,
+        "ci_hi": 8.2736,
+        "p": 0.0124,
+        "tau2": 0.1063
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 3.2422,
+          "ci_lo": 1.0844,
+          "ci_hi": 9.6935,
+          "p": 0.0392
+        },
+        {
+          "omitted": "van den Bekerom 2010 / Tol 2017",
+          "rr": 2.1792,
+          "ci_lo": 1.1869,
+          "ci_hi": 4.0012,
+          "p": 0.0202
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 2.5355,
+          "ci_lo": 1.2283,
+          "ci_hi": 5.234,
+          "p": 0.02
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 2.4294,
+          "ci_lo": 1.3255,
+          "ci_hi": 4.4525,
+          "p": 0.0116
+        },
+        {
+          "omitted": "Dorr 1986",
+          "rr": 2.1577,
+          "ci_lo": 1.1475,
+          "ci_hi": 4.0569,
+          "p": 0.0246
+        },
+        {
+          "omitted": "Baker 2006 / Avery 2011",
+          "rr": 2.2512,
+          "ci_lo": 1.2268,
+          "ci_hi": 4.131,
+          "p": 0.017
+        },
+        {
+          "omitted": "Xu 2017",
+          "rr": 2.3082,
+          "ci_lo": 1.2593,
+          "ci_hi": 4.2306,
+          "p": 0.0149
+        },
+        {
+          "omitted": "Macaulay 2008",
+          "rr": 2.2922,
+          "ci_lo": 1.2504,
+          "ci_hi": 4.2018,
+          "p": 0.0154
+        }
+      ]
+    },
+    "dislocation_conventional_tha_rct_only": {
+      "endpoint": "dislocation_conventional_tha_rct_only",
+      "horizon": "as_reported",
+      "sparse": true,
+      "k_total": 9,
+      "k_estimable": 7,
+      "excluded_double_zero": [
+        "Blomfeldt 2007 / Hedbeck 2011",
+        "Sharma 2016"
+      ],
+      "events_arm1": 50,
+      "n_arm1": 1057,
+      "events_arm0": 20,
+      "n_arm0": 1091,
+      "rate_arm1_pct": 4.73,
+      "rate_arm0_pct": 1.83,
+      "events_arm1_all": 50,
+      "n_arm1_all": 1157,
+      "events_arm0_all": 20,
+      "n_arm0_all": 1191,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "rr": 2.014,
+          "ci_lo": 1.136,
+          "ci_hi": 3.572,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 8,
+          "n1": 115,
+          "e0": 0,
+          "n0": 137,
+          "rr": 20.224,
+          "ci_lo": 1.18,
+          "ci_hi": 346.658,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "rr": 1.5,
+          "ci_lo": 0.259,
+          "ci_hi": 8.7,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 8.023,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Baker 2006 / Avery 2011",
+          "e1": 3,
+          "n1": 40,
+          "e0": 0,
+          "n0": 41,
+          "rr": 7.171,
+          "ci_lo": 0.382,
+          "ci_hi": 134.53,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Xu 2017",
+          "e1": 1,
+          "n1": 38,
+          "e0": 0,
+          "n0": 38,
+          "rr": 3,
+          "ci_lo": 0.126,
+          "ci_hi": 71.4,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Macaulay 2008",
+          "e1": 1,
+          "n1": 17,
+          "e0": 0,
+          "n0": 23,
+          "rr": 4,
+          "ci_lo": 0.173,
+          "ci_hi": 92.575,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 2.1577,
+        "ci_lo": 1.1475,
+        "ci_hi": 4.0569,
+        "p": 0.0246,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 4.761,
+        "Q_p": 0.5748,
+        "df": 6,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 2.1577,
+        "ci_lo": 1.2294,
+        "ci_hi": 3.7867,
+        "p": 0.0155,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 2.1577,
+        "ci_lo": 1.3012,
+        "ci_hi": 3.5779,
+        "p": 0.0029
+      },
+      "pm_knha_rr": {
+        "est": 2.1577,
+        "ci_lo": 1.1475,
+        "ci_hi": 4.0569,
+        "p": 0.0246,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 2.73,
+        "ci_lo": -0.51,
+        "ci_hi": 5.97,
+        "p": 0.0849
+      },
+      "reml_knha_rd_all_pp": {
+        "k": 9,
+        "est": 1.46,
+        "ci_lo": -0.64,
+        "ci_hi": 3.57,
+        "p": 0.1471
+      },
+      "mh_rr": {
+        "est": 2.5577,
+        "ci_lo": 1.54,
+        "ci_hi": 4.2479,
+        "p": 0.0003
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 7,
+        "est": 2.6619,
+        "ci_lo": 1.5727,
+        "ci_hi": 4.5054,
+        "p": 0.0003,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 2.7517,
+          "ci_lo": 0.6709,
+          "ci_hi": 11.2864,
+          "p": 0.1246
+        },
+        {
+          "omitted": "van den Bekerom 2010 / Tol 2017",
+          "rr": 2.0053,
+          "ci_lo": 1.022,
+          "ci_hi": 3.9349,
+          "p": 0.0452
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 2.2296,
+          "ci_lo": 1.1154,
+          "ci_hi": 4.4568,
+          "p": 0.0309
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 2.2647,
+          "ci_lo": 1.1567,
+          "ci_hi": 4.4341,
+          "p": 0.026
+        },
+        {
+          "omitted": "Baker 2006 / Avery 2011",
+          "rr": 2.0796,
+          "ci_lo": 1.0605,
+          "ci_hi": 4.0779,
+          "p": 0.0382
+        },
+        {
+          "omitted": "Xu 2017",
+          "rr": 2.1392,
+          "ci_lo": 1.0925,
+          "ci_hi": 4.1885,
+          "p": 0.0334
+        },
+        {
+          "omitted": "Macaulay 2008",
+          "rr": 2.1225,
+          "ci_lo": 1.0839,
+          "ci_hi": 4.1565,
+          "p": 0.0346
+        }
+      ]
+    },
+    "dislocation_24m_identifiable": {
+      "endpoint": "dislocation_24m_identifiable",
+      "horizon": "24m",
+      "sparse": true,
+      "k_total": 3,
+      "k_estimable": 3,
+      "excluded_double_zero": [],
+      "events_arm1": 37,
+      "n_arm1": 847,
+      "events_arm0": 20,
+      "n_arm0": 852,
+      "rate_arm1_pct": 4.37,
+      "rate_arm0_pct": 2.35,
+      "events_arm1_all": 37,
+      "n_arm1_all": 847,
+      "events_arm0_all": 20,
+      "n_arm0_all": 852,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "rr": 2.014,
+          "ci_lo": 1.136,
+          "ci_hi": 3.572,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 3,
+          "n1": 69,
+          "e0": 2,
+          "n0": 69,
+          "rr": 1.5,
+          "ci_lo": 0.259,
+          "ci_hi": 8.7,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "e1": 0,
+          "n1": 60,
+          "e0": 1,
+          "n0": 60,
+          "rr": 0.333,
+          "ci_lo": 0.014,
+          "ci_hi": 8.023,
+          "single_zero_cc": true
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.8614,
+        "ci_lo": 0.5727,
+        "ci_hi": 6.0501,
+        "p": 0.1514,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.254,
+        "Q_p": 0.5343,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.8614,
+        "ci_lo": 0.7321,
+        "ci_hi": 4.733,
+        "p": 0.1033,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.8614,
+        "ci_lo": 1.0881,
+        "ci_hi": 3.1845,
+        "p": 0.0233
+      },
+      "pm_knha_rr": {
+        "est": 1.8614,
+        "ci_lo": 0.5727,
+        "ci_hi": 6.0501,
+        "p": 0.1514,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.81,
+        "ci_lo": -5.59,
+        "ci_hi": 7.22,
+        "p": 0.6395
+      },
+      "mh_rr": {
+        "est": 1.8614,
+        "ci_lo": 1.0898,
+        "ci_hi": 3.1793,
+        "p": 0.0229
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 1.9027,
+        "ci_lo": 1.0946,
+        "ci_hi": 3.3073,
+        "p": 0.0226,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "HEALTH Investigators 2019",
+          "rr": 1.0551,
+          "ci_lo": 0,
+          "ci_hi": 22642.3326,
+          "p": 0.9566
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 1.6639,
+          "ci_lo": 0.0015,
+          "ci_hi": 1899.2757,
+          "p": 0.5269
+        },
+        {
+          "omitted": "Chammout 2019 / Mili-Schmidt 2026 (HOPE)",
+          "rr": 1.9577,
+          "ci_lo": 0.0573,
+          "ci_hi": 66.9119,
+          "p": 0.2497
+        }
+      ]
+    },
+    "dislocation_health_only": {
+      "endpoint": "dislocation_health_only",
+      "horizon": "24m",
+      "sparse": true,
+      "k_total": 1,
+      "k_estimable": 1,
+      "excluded_double_zero": [],
+      "events_arm1": 34,
+      "n_arm1": 718,
+      "events_arm0": 17,
+      "n_arm0": 723,
+      "rate_arm1_pct": 4.74,
+      "rate_arm0_pct": 2.35,
+      "events_arm1_all": 34,
+      "n_arm1_all": 718,
+      "events_arm0_all": 17,
+      "n_arm0_all": 723,
+      "studies": [
+        {
+          "trial": "HEALTH Investigators 2019",
+          "e1": 34,
+          "n1": 718,
+          "e0": 17,
+          "n0": 723,
+          "rr": 2.014,
+          "ci_lo": 1.136,
+          "ci_hi": 3.572,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 2.0139,
+        "ci_lo": 1.1356,
+        "ci_hi": 3.5717,
+        "p": 0.0166,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0,
+        "Q_p": 1,
+        "test": "single_trial_wald"
+      },
+      "reml_knha_rd_pp": {
+        "est": 2.38,
+        "ci_lo": 0.48,
+        "ci_hi": 4.29,
+        "p": 0.0142
+      },
+      "mh_rr": {
+        "est": 2.0139,
+        "ci_lo": 1.1356,
+        "ci_hi": 3.5717,
+        "p": 0.0166
+      }
+    }
+  },
+  "white5_rmst_and_cox": {
+    "rmst2_tau12": {
+      "tau_months": 12,
+      "rmst_cem_months": 9.8067,
+      "rmst_cem_ci_months": [
+        9.4732,
+        10.1402
+      ],
+      "rmst_unc_months": 9.5097,
+      "rmst_unc_ci_months": [
+        9.1627,
+        9.8567
+      ],
+      "rmst_cem_days": 298.49,
+      "rmst_unc_days": 289.45,
+      "drmst_months": 0.297,
+      "drmst_ci_months": [
+        -0.1843,
+        0.7783
+      ],
+      "drmst_days": 9.04,
+      "drmst_ci_days": [
+        -5.61,
+        23.69
+      ],
+      "p": 0.2265
+    },
+    "rmst2_trajectory": [
+      {
+        "tau_months": 1,
+        "rmst_cem_months": 0.9467,
+        "rmst_unc_months": 0.9546,
+        "drmst_months": -0.0078,
+        "drmst_ci_lo_months": -0.0294,
+        "drmst_ci_hi_months": 0.0137,
+        "drmst_days": -0.24,
+        "drmst_ci_lo_days": -0.9,
+        "drmst_ci_hi_days": 0.42,
+        "p": 0.4756
+      },
+      {
+        "tau_months": 2,
+        "rmst_cem_months": 1.8498,
+        "rmst_unc_months": 1.851,
+        "drmst_months": -0.0012,
+        "drmst_ci_lo_months": -0.0529,
+        "drmst_ci_hi_months": 0.0505,
+        "drmst_days": -0.04,
+        "drmst_ci_lo_days": -1.61,
+        "drmst_ci_hi_days": 1.54,
+        "p": 0.9643
+      },
+      {
+        "tau_months": 3,
+        "rmst_cem_months": 2.7242,
+        "rmst_unc_months": 2.7042,
+        "drmst_months": 0.0199,
+        "drmst_ci_lo_months": -0.067,
+        "drmst_ci_hi_months": 0.1069,
+        "drmst_days": 0.61,
+        "drmst_ci_lo_days": -2.04,
+        "drmst_ci_hi_days": 3.25,
+        "p": 0.6532
+      },
+      {
+        "tau_months": 4,
+        "rmst_cem_months": 3.5786,
+        "rmst_unc_months": 3.5307,
+        "drmst_months": 0.0479,
+        "drmst_ci_lo_months": -0.0773,
+        "drmst_ci_hi_months": 0.1732,
+        "drmst_days": 1.46,
+        "drmst_ci_lo_days": -2.35,
+        "drmst_ci_hi_days": 5.27,
+        "p": 0.4533
+      },
+      {
+        "tau_months": 6,
+        "rmst_cem_months": 5.2262,
+        "rmst_unc_months": 5.1234,
+        "drmst_months": 0.1028,
+        "drmst_ci_lo_months": -0.1048,
+        "drmst_ci_hi_months": 0.3104,
+        "drmst_days": 3.13,
+        "drmst_ci_lo_days": -3.19,
+        "drmst_ci_hi_days": 9.45,
+        "p": 0.332
+      },
+      {
+        "tau_months": 8,
+        "rmst_cem_months": 6.8096,
+        "rmst_unc_months": 6.648,
+        "drmst_months": 0.1615,
+        "drmst_ci_lo_months": -0.1338,
+        "drmst_ci_hi_months": 0.4568,
+        "drmst_days": 4.92,
+        "drmst_ci_lo_days": -4.07,
+        "drmst_ci_hi_days": 13.9,
+        "p": 0.2837
+      },
+      {
+        "tau_months": 10,
+        "rmst_cem_months": 8.3295,
+        "rmst_unc_months": 8.1142,
+        "drmst_months": 0.2154,
+        "drmst_ci_lo_months": -0.1715,
+        "drmst_ci_hi_months": 0.6023,
+        "drmst_days": 6.56,
+        "drmst_ci_lo_days": -5.22,
+        "drmst_ci_hi_days": 18.33,
+        "p": 0.2752
+      },
+      {
+        "tau_months": 12,
+        "rmst_cem_months": 9.8067,
+        "rmst_unc_months": 9.5097,
+        "drmst_months": 0.297,
+        "drmst_ci_lo_months": -0.1843,
+        "drmst_ci_hi_months": 0.7783,
+        "drmst_days": 9.04,
+        "drmst_ci_lo_days": -5.61,
+        "drmst_ci_hi_days": 23.69,
+        "p": 0.2265
+      }
+    ],
+    "cox_overall_0_12m": {
+      "hr": 0.8577,
+      "ci_lo": 0.6876,
+      "ci_hi": 1.07,
+      "p": 0.1737
+    },
+    "schoenfeld_zph": {
+      "chisq": 1.902,
+      "p": 0.1678
+    },
+    "cox_piecewise_0_1m": {
+      "events_cem": 47,
+      "events_unc": 40,
+      "hr": 1.2066,
+      "ci_lo": 0.7915,
+      "ci_hi": 1.8393,
+      "p": 0.3827
+    },
+    "cox_piecewise_1_12m": {
+      "events_cem": 100,
+      "events_unc": 129,
+      "hr": 0.7528,
+      "ci_lo": 0.5797,
+      "ci_hi": 0.9774,
+      "p": 0.0331
+    }
+  }
+}

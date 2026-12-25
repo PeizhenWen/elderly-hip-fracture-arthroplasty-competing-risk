@@ -1,0 +1,67 @@
+{
+  "total_files": 12,
+  "code_files": 4,
+  "results_files": 8,
+  "files": [
+    {
+      "path": "code/01_reconstruct_and_model.py",
+      "bytes": 28153,
+      "sha256": "3d6a6cc7c0fb44d292d7b45b68a2091907b5cec0e3365ac55253eeccd806d8ee"
+    },
+    {
+      "path": "code/02_r_metafor_and_rmst.R",
+      "bytes": 12648,
+      "sha256": "34760b7bb3c98fe458b33cd675adfb7161367b36adefc36bfb9df78ad3f777fe"
+    },
+    {
+      "path": "code/03_generate_figures.py",
+      "bytes": 25797,
+      "sha256": "f669cfe43259a95695f0c7cf5757d395f7c255d1e1dc121a8b2223e4894f0a07"
+    },
+    {
+      "path": "code/exact_horizon.py",
+      "bytes": 19830,
+      "sha256": "428355460fc0d7b6ddb63f49145e7e665ec3ee478eb7dbae21f81f405dd2fe1e"
+    },
+    {
+      "path": "results/ipd_white5_os_12m.csv",
+      "bytes": 42251,
+      "sha256": "b6b3c3cd3447030ebcac9bb926c903610f21e74eac59043520df2f3c39545215"
+    },
+    {
+      "path": "results/master_results.json",
+      "bytes": 137917,
+      "sha256": "994e1360f0351e0b9a230139a98e1a2e209726dc0fc00d3c918e85468a633adb"
+    },
+    {
+      "path": "results/meta_inputs_v32.json",
+      "bytes": 27439,
+      "sha256": "526f7ba47fea531ef6a8f689c8716f5639695c8a25965eec18ddfcc2799c4d48"
+    },
+    {
+      "path": "results/r_metafor_rmst_results.json",
+      "bytes": 106442,
+      "sha256": "b22182cdfc4e52ea6276f757ae1ba57c3a3202554844a2205855f3ad64bce05e"
+    },
+    {
+      "path": "results/track_a_trials_verified.csv",
+      "bytes": 3670,
+      "sha256": "6503a2923a351068916368e8e0790a366f41e9afc6d1b994aec3421d85f5f4bc"
+    },
+    {
+      "path": "results/track_b_published_horizons.csv",
+      "bytes": 957,
+      "sha256": "1d8282d7b85e2c8096bfb4ec3f3c5e1636512afd2ec91b2178f3707efa5e200d"
+    },
+    {
+      "path": "results/track_b_trials_verified.csv",
+      "bytes": 2400,
+      "sha256": "251b9f746ea2660f76fd219f265e94a6f5be721b8564532a47e72208b290b4bd"
+    },
+    {
+      "path": "results/white5_monthly_qa.csv",
+      "bytes": 996,
+      "sha256": "1c7833d26c4b2fbcc92a6035487fdab01314a5cd0ddebec9952a9decd6046d0b"
+    }
+  ]
+}

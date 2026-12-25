@@ -1,0 +1,16 @@
+trial,pmid,reg,country,gen,conv_tha,horizon_m,ge5y,mean_age,female_pct,n_tha,n_ha,n_rand_total,d_early_m,d_early_tha,d_early_ha,d_12m_tha,d_12m_ha,d_24m_tha,d_24m_ha,d_late_m,d_late_tha,d_late_ha,reop_m,reop_tha,reop_ha,disloc_tha,disloc_ha,ppf_tha,ppf_ha,d_12y_tha,d_12y_ha,d_10y_tha,d_10y_ha
+HEALTH Investigators 2019,31557429,NCT00556842,10 countries,modern,True,24,False,78.9,70.1,718,723,1495,,,,,,103.0,95.0,,,,24.0,57.0,60.0,34.0,17.0,38.0,35.0,,,,
+van den Bekerom 2010 / Tol 2017,20884982;28148669,NR,Netherlands,modern,True,144,True,81.1,81.3,115,137,252,,,,16.0,18.0,,,60.0,71.0,61.0,60.0,2.0,6.0,8.0,0.0,,,97.0,105.0,,
+Keating 2005/2006 (3-arm concurrent),16202351;16452734,NIHR-HTA-9/41,UK,modern,True,24,False,75.3,76.8,69,69,138,4.0,2.0,5.0,4.0,6.0,6.0,9.0,,,,24.0,6.0,5.0,3.0,2.0,,,,,,
+Chammout 2019 / Mili-Schmidt 2026 (HOPE),31334466;41869491,NCT02246335,Sweden,modern,True,120,True,85.5,75.0,60,60,120,,,,,,4.0,4.0,48.0,15.0,14.0,24.0,1.0,2.0,0.0,1.0,,,,,33.0,37.0
+Blomfeldt 2007 / Hedbeck 2011,17322427;21368076,NR,Sweden,modern,True,48,False,80.6,84.2,60,60,120,4.0,2.0,2.0,4.0,3.0,,,48.0,17.0,14.0,,,,0.0,0.0,,,,,,
+Parker 2019/2023,31543318;37441858,NCT02998359,UK,modern,True,60,True,77.0,76.2,52,53,105,4.0,2.0,1.0,4.0,2.0,,,,,,12.0,4.0,2.0,,,,,,,,
+Dorr 1986,3559574,NR,USA,modern,True,48,False,69.0,70.0,39,50,89,,,,,,,,,,,48.0,2.0,4.0,7.0,2.0,,,,,,
+Mouzopoulos 2008,17431621,NR,Greece,modern,True,48,False,73.7,73.3,43,43,86,,,,6.0,6.0,,,48.0,15.0,13.0,48.0,1.0,5.0,,,,,,,,
+Baker 2006 / Avery 2011,17142407;21768626,NR,UK,modern,True,108,True,75.0,79.0,40,41,81,,,,,,,,108.0,13.0,21.0,108.0,1.0,4.0,3.0,0.0,,,,,,
+Sharma 2016,27437316,NR,India,modern,True,12,False,75.5,55.0,40,40,80,0.25,1.0,0.0,,,,,,,,,,,0.0,0.0,,,,,,
+Xu 2017,Cochrane-CD013410,NR,China,modern,True,60,True,72.0,65.8,38,38,76,,,,,,,,60.0,5.0,7.0,,,,1.0,0.0,2.0,3.0,,,,
+Iorio 2019 (Dual-Mobility THA),31674902,NR,Italy,modern,False,12,False,82.0,70.0,30,30,60,1.0,1.0,1.0,4.0,5.0,,,,,,12.0,0.0,1.0,0.0,5.0,,,,,,
+Macaulay 2008,18722297,NR,USA,modern,True,34,False,79.0,47.5,17,23,40,,,,5.0,1.0,,,34.0,5.0,9.0,24.0,0.0,1.0,1.0,0.0,,,,,,
+Sonaje 2018,29030710,NR,India,modern,True,24,False,67.5,55.0,20,20,42,,,,,,,,,,,24.0,0.0,1.0,,,1.0,0.0,,,,
+Skinner 1989 / Ravikumar 2000,2693355;11154750,NR,UK,legacy,True,156,True,81.5,90.0,89,91,180,2.0,9.0,14.0,21.0,25.0,,,156.0,74.0,78.0,156.0,6.0,22.0,18.0,12.0,,,,,,
