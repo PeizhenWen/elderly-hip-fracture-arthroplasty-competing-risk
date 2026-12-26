@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Article 31 (final) Publication Vector Figure Generator
+Article 31 (v3.3 — BJJ Sovereign Polish) Publication Vector Figure Generator
 Generates strictly 3 Main Figures (3F+2T = 5 main displays) + 3 Supplementary Figures.
 Hard visual compliance:
   - Pure vector PDF (pdf.fonttype=42, ps.fonttype=42, Type 3 fonts = 0)
@@ -24,14 +24,18 @@ from matplotlib.ticker import NullFormatter
 plt.rcParams.update({
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
-    "font.family": "sans-serif",
-    "font.sans-serif": ["DejaVu Sans", "Arial", "Helvetica"],
-    "font.size": 8.0,
-    "axes.titlesize": 9.0,
-    "axes.labelsize": 8.2,
-    "xtick.labelsize": 7.5,
-    "ytick.labelsize": 7.5,
-    "legend.fontsize": 7.5,
+    "font.family": "serif",
+    "font.serif": ["Times New Roman"],
+    "mathtext.fontset": "custom",
+    "mathtext.rm": "Times New Roman",
+    "mathtext.it": "Times New Roman:italic",
+    "mathtext.bf": "Times New Roman:bold",
+    "font.size": 8.5,
+    "axes.titlesize": 9.4,
+    "axes.labelsize": 8.6,
+    "xtick.labelsize": 7.8,
+    "ytick.labelsize": 7.8,
+    "legend.fontsize": 7.8,
     "axes.spines.top": False,
     "axes.spines.right": False,
     "axes.grid": False,
@@ -40,10 +44,10 @@ plt.rcParams.update({
     "axes.facecolor": "white",
 })
 
-BASE = pathlib.Path(__file__).resolve().parent.parent
+BASE = pathlib.Path(str(Path(__file__).resolve().parents[1]))
 RES = BASE / "_WORK" / "03_results"
 FIG = BASE / "_WORK" / "04_figures"
-SUB_FIG = BASE / "figures"
+SUB_FIG = BASE / "SUBMISSION" / "00_" / "Figure"
 FIG.mkdir(parents=True, exist_ok=True)
 SUB_FIG.mkdir(parents=True, exist_ok=True)
 
@@ -180,9 +184,9 @@ def make_figure_1():
         "stat_txt": f"{ri['est']:.2f} ({ri['ci_lo']:.2f}–{ri['ci_hi']:.2f}), P={ri['p']:.3f}",
     })
     rows_b.append({
-        "label": "MH RR / GLMM OR (continuity-free)",
+        "label": "MH RR (continuity-free)",
         "est": mhi["est"], "lo": mhi["ci_lo"], "hi": mhi["ci_hi"], "color": C_PURP, "summary": True,
-        "stat_txt": f"MH {mhi['est']:.2f} | GLMM OR {gli['est']:.2f}",
+        "stat_txt": f"MH {mhi['est']:.2f} (GLMM OR {gli['est']:.2f})",
     })
     rows_b.append({"header": True, "label": "Postoperative PPF (modern RCTs, k=7)"})
     rpo = p_po["reml_knha_rr"]
@@ -194,9 +198,9 @@ def make_figure_1():
         "stat_txt": f"{rpo['est']:.2f} ({rpo['ci_lo']:.2f}–{rpo['ci_hi']:.2f}), P={rpo['p']:.3f}",
     })
     rows_b.append({
-        "label": "MH RR / GLMM OR (continuity-free)",
+        "label": "MH RR (continuity-free)",
         "est": mhpo["est"], "lo": mhpo["ci_lo"], "hi": mhpo["ci_hi"], "color": C_PURP, "summary": True,
-        "stat_txt": f"MH {mhpo['est']:.2f} | GLMM OR {glpo['est']:.2f}",
+        "stat_txt": f"MH {mhpo['est']:.2f} (GLMM OR {glpo['est']:.2f})",
     })
 
     fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(8.8, 8.8), gridspec_kw={"height_ratios": [12, 13]})
@@ -275,8 +279,8 @@ def make_figure_2():
     ax2.annotate(
         f"12-month ΔRMST:\n+{r12['drmst_days']:.2f} d ({ci_lo_str} to +{r12['drmst_ci_days'][1]:.2f})\n"
         f"P = {r12['p']:.3f} | vector trapezoidal +{w5['direct_vector_trapz_drmst_12m_days']:.2f} d",
-        xy=(12, r12["drmst_days"]), xytext=(3.6, 16.5),
-        fontsize=7.0, fontweight="bold", color=C_DARK,
+        xy=(12, r12["drmst_days"]), xytext=(3.1, 16.5),
+        fontsize=7.3, fontweight="bold", color=C_DARK,
         arrowprops=dict(arrowstyle="->", color=C_DARK, lw=0.9),
         bbox=dict(boxstyle="round,pad=0.32", facecolor="white", edgecolor=C_GRAY, lw=0.7),
     )
@@ -308,7 +312,7 @@ def make_figure_3():
         ("24-month mortality (k=3)", tb["mortality_24m_modern_published"], C_BLUE),
         ("4-year mortality (k=3)", tb["mortality_4y_modern_published"], C_BLUE),
         ("24-month secondary procedures (k=5)", tb["reoperation_24m_exact"], C_TEAL),
-        ("HEALTH dislocation (24m, k=1)", tb["dislocation_health_only"], C_VERM),
+        ("Dislocation, identifiable 24m (k=3)", tb["dislocation_24m_identifiable"], C_VERM),
         ("Conv.-cup dislocation, as reported (k=8/10)", tb["dislocation_conventional_tha"], C_VERM),
         ("Conv.-cup dislocation, RCT-only (k=7/9)", tb["dislocation_conventional_tha_rct_only"], C_PURP),
     ]
@@ -317,15 +321,15 @@ def make_figure_3():
     for y, (lbl, ep, col) in zip(y_pos, items):
         r = ep["reml_knha_rr"]
         est, lo, hi = r["est"], r["ci_lo"], r["ci_hi"]
-        ax1.plot([max(lo, 0.35), min(hi, 5.8)], [y, y], color=col, lw=1.7)
+        ax1.plot([max(lo, 0.35), min(hi, 6.8)], [y, y], color=col, lw=1.7)
         ax1.scatter([est], [y], color=col, s=44, zorder=4, edgecolor="white", lw=0.5)
         extra = ""
-        if "Conv.-cup" in lbl:
+        if "dislocation" in lbl.lower():
             extra = f"\n(MH {ep['mh_rr']['est']:.2f}; GLMM OR {ep['glmm_or']['est']:.2f})"
-        ax1.text(6.35, y, f"RR {est:.2f} ({lo:.2f}–{hi:.2f}), P={r['p']:.3f}{extra}",
+        ax1.text(7.5, y, f"RR {est:.2f} ({lo:.2f}–{hi:.2f}), P={r['p']:.3f}{extra}",
                  fontsize=7.3, va="center", ha="left", color=C_DARK, clip_on=False)
     ax1.set_xscale("log")
-    ax1.set_xlim(0.35, 5.8)
+    ax1.set_xlim(0.35, 6.8)
     ax1.set_xticks([0.5, 1.0, 2.0, 4.0])
     ax1.set_xticklabels(["0.5", "1.0", "2.0", "4.0"])
     ax1.xaxis.set_minor_locator(matplotlib.ticker.NullLocator())
@@ -334,11 +338,11 @@ def make_figure_3():
     ax1.set_yticklabels([x[0] for x in items], fontsize=7.6)
     ax1.set_ylim(-0.85, len(items) - 0.3)
     ax1.set_xlabel("Risk Ratio (THA vs HA; >1 higher risk with THA)", fontweight="bold")
-    ax1.set_title("Track B: THA vs HA Meta-Analysis (15 Trials; REML-mHK)", fontsize=8.6, fontweight="bold", loc="left", pad=8)
+    ax1.set_title("Track B: THA vs HA Meta-Analysis (14 Pooled Trials; REML-mHK)", fontsize=8.8, fontweight="bold", loc="left", pad=8)
     ax1.text(-0.07, 1.05, "a", transform=ax1.transAxes, fontsize=10.5, fontweight="bold")
 
     h_rows = [
-        ("Secondary procedures 0–24 mo (57/718 vs 60/723)", hl["published_hr_overall"], C_BLUE, "95% CI"),
+        ("Unplanned secondary procedures 0–24 mo (57/718 vs 60/723)", hl["published_hr_overall"], C_BLUE, "95% CI"),
         ("Secondary procedures Yr 1 (0–12 mo, post hoc)", hl["published_hr_year1"], C_VERM, "95% CI"),
         ("Secondary procedures Yr 2 (12–24 mo, post hoc)", hl["published_hr_year2"], C_TEAL, "95% CI"),
         ("Dislocation 0–24 mo (34/718 vs 17/723)", hl["published_dislocation_hr_24m"], C_VERM, "99% CI"),
@@ -365,13 +369,13 @@ def make_figure_3():
     ax2.set_title("HEALTH (N = 1,441): Published 24-Month HRs and Fréchet Bounds", fontsize=8.6, fontweight="bold", loc="left", pad=8)
     ax2.text(0.02, 0.04,
              "Published counts only (zero synthetic event times).\n"
-             "Fréchet overlap bounds (reoperation preceding death):\n"
+             "Fréchet overlap bounds (secondary procedure preceding death):\n"
              "THA 0–57 of 103 deaths | HA 0–60 of 95 deaths.",
-             transform=ax2.transAxes, fontsize=7.0, color=C_DARK,
+             transform=ax2.transAxes, fontsize=7.0, color=C_DARK, zorder=6,
              bbox=dict(boxstyle="round,pad=0.32", facecolor="#F9FAFB", edgecolor=C_GRAY, lw=0.6))
     ax2.text(-0.07, 1.05, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
 
-    plt.subplots_adjust(left=0.37, right=0.69, top=0.93, bottom=0.08, hspace=0.42)
+    plt.subplots_adjust(left=0.40, right=0.69, top=0.93, bottom=0.08, hspace=0.42)
     out = FIG / "Figure_3.pdf"
     fig.savefig(out, format="pdf")
     plt.close(fig)
@@ -381,46 +385,46 @@ def make_figure_3():
 def make_supp_figures():
     """Generate 3 Supplementary Vector PDFs + 300-DPI PNGs for Supplement embedding."""
     # Figure S1: Clean Trial Selection & Horizon-Governance Flow (generous padding, ZERO overflow!)
-    fig, ax = plt.subplots(figsize=(8.6, 5.4))
+    fig, ax = plt.subplots(figsize=(9.2, 6.1))
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     ax.axis("off")
     boxes = [
-        (0.06, 0.80, 0.88, 0.16,
+        (0.05, 0.81, 0.90, 0.16,
          "Records Identified and Audited\n"
-         "Cochrane CD013410 + ClinicalTrials.gov (148 interventional, 127 RCTs) + PubMed\n"
-         "35 eligible randomised hip-fracture trials (9,718 randomised patients)"),
-        (0.06, 0.55, 0.88, 0.17,
-         "Quarantined Outside Displaced-Fracture Arthroplasty Pooling (3 Trials; 2,767 randomised)\n"
-         "FAITH (internal fixation, n = 1,108)  |  Dolatowski 2019 (nondisplaced, n = 219)\n"
-         "HipSTHeR (completed register-RCT protocol awaiting peer-reviewed outcomes, n = 1,440)"),
-        (0.04, 0.24, 0.43, 0.22,
-         "Track A: Femoral Fixation Meta-Analysis\n"
-         "17 RCTs (N = 3,987 analysed)\n"
-         "• 9 modern-stem RCTs (n = 2,969)\n"
-         "• 8 legacy-stem RCTs (n = 1,018)\n"
-         "+ WHiTE 5 exact Guyot RMST (n = 1,225)"),
-        (0.53, 0.24, 0.43, 0.22,
-         "Track B: THA vs HA Meta-Analysis\n"
-         "15 RCTs (N = 2,908 analysed)\n"
-         "• 14 modern RCTs (n = 2,728)\n"
-         "• 1 legacy RCT (n = 180)\n"
-         "+ HEALTH published HRs & bounds (n = 1,441)"),
-        (0.06, 0.03, 0.88, 0.14,
-         "Horizon-Governed and Sparse-Count Synthesis (REML-mHK, Mantel–Haenszel, Binomial GLMM, RMST)\n"
-         "28 trials pooled across exact milestones | Zero synthetic HEALTH times | Exact WHiTE 5 risk-table parity"),
+         "Cochrane CD013410 (July 2020) + ClinicalTrials.gov (11 Dec 2026: 148 interventional, 127 RCTs) + PubMed (13 Dec 2026)\n"
+         "36 assessed hip-fracture trials (9,787 randomised patients or hips)"),
+        (0.05, 0.56, 0.90, 0.18,
+         "Excluded from Displaced-Fracture Arthroplasty Pooling (4 Trials; 2,836 randomised)\n"
+         "Non-arthroplasty / undisplaced reference (3): FAITH (n = 1,108) | Dolatowski 2019 (n = 219) | HipSTHeR protocol (n = 1,440)\n"
+         "Dedicated THA-only fixation trial (1): Chammout 2017 (n = 69; outside HA-anchored Track A)"),
+        (0.03, 0.22, 0.45, 0.26,
+         "Track A: Femoral Fixation (17 Included Trials)\n"
+         "3,987 analysed patients/hips (16 RCTs, 1 quasi-RCT)\n"
+         "• 9 modern-stem RCTs (n = 2,969; 8 HA, 1 mixed HA/THA)\n"
+         "• 8 legacy trials (n = 1,018; 5 pooled, 3 descriptive)\n"
+         "14 pooled | 3 descriptive + WHiTE 5 RMST (n = 1,225)"),
+        (0.52, 0.22, 0.45, 0.26,
+         "Track B: THA vs HA (15 Included Trials)\n"
+         "2,908 analysed patients (11 RCTs, 4 quasi-RCTs)\n"
+         "• 14 modern trials (n = 2,728; all 14 pooled)\n"
+         "• 1 legacy quasi-RCT (n = 180; descriptive only)\n"
+         "14 pooled | 1 descriptive + HEALTH bounds (n = 1,441)"),
+        (0.05, 0.02, 0.90, 0.13,
+         "Matched-Horizon & Sparse-Count Synthesis (REML-mHK, Mantel–Haenszel, Binomial GLMM, RMST)\n"
+         "32 included (27 RCTs, 5 quasi-RCTs) → 28 quantitatively pooled (14 Track A, 14 Track B) | 4 descriptive"),
     ]
     for x, y, w, h, txt in boxes:
-        patch = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.015,rounding_size=0.02",
+        patch = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.014,rounding_size=0.02",
                                facecolor="#F8FAFC", edgecolor=C_DARK, lw=0.9)
         ax.add_patch(patch)
         ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center",
-                fontsize=7.6, color=C_DARK, linespacing=1.35)
-    ax.annotate("", xy=(0.50, 0.735), xytext=(0.50, 0.785), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
-    ax.annotate("", xy=(0.255, 0.475), xytext=(0.44, 0.535), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
-    ax.annotate("", xy=(0.745, 0.475), xytext=(0.56, 0.535), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
-    ax.annotate("", xy=(0.34, 0.185), xytext=(0.255, 0.225), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
-    ax.annotate("", xy=(0.66, 0.185), xytext=(0.745, 0.225), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
+                fontsize=7.4, color=C_DARK, linespacing=1.35)
+    ax.annotate("", xy=(0.50, 0.760), xytext=(0.50, 0.790), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
+    ax.annotate("", xy=(0.255, 0.500), xytext=(0.43, 0.540), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
+    ax.annotate("", xy=(0.745, 0.500), xytext=(0.57, 0.540), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
+    ax.annotate("", xy=(0.35, 0.170), xytext=(0.255, 0.200), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
+    ax.annotate("", xy=(0.65, 0.170), xytext=(0.745, 0.200), arrowprops=dict(arrowstyle="->", lw=1.0, color=C_DARK))
     fig.savefig(FIG / "Figure_S1.pdf", format="pdf", bbox_inches="tight")
     fig.savefig(FIG / "Figure_S1.png", format="png", dpi=300, bbox_inches="tight")
     plt.close(fig)
@@ -470,7 +474,7 @@ def make_supp_figures():
         "Pure HA RCTs (k=7)\n12-month Mortality",
         "AOANJRR Fracture THA\n1-year Mortality",
         "UK NJR Fracture THR\n1-year Mortality",
-        "THA-arm RCTs (k=6)\n12-month Mortality",
+        "THA-arm Trials (k=6)\n12-month Mortality",
     ]
     vals = [
         reg["aoa_ha_1y_vs_modern_ha_rct_12m"]["registry_pct"],
@@ -487,7 +491,7 @@ def make_supp_figures():
     ax.set_xticklabels(labels, fontsize=7.4)
     ax.set_ylabel("All-cause 1-year mortality (%)", fontweight="bold")
     ax.set_ylim(0, 32)
-    ax.set_title("External Observational Registry Context vs Matched RCT Benchmarks (Non-Causal)", fontsize=8.5, fontweight="bold", loc="left")
+    ax.set_title("External Observational Registry Context vs Matched Trial Benchmarks (Non-Causal)", fontsize=8.5, fontweight="bold", loc="left")
     fig.savefig(FIG / "Figure_S3.pdf", format="pdf", bbox_inches="tight")
     fig.savefig(FIG / "Figure_S3.png", format="png", dpi=300, bbox_inches="tight")
     plt.close(fig)
@@ -498,7 +502,7 @@ def main():
     make_figure_2()
     make_figure_3()
     make_supp_figures()
-    print("[A31 FIGURES final OK] 3 Main Figures + 3 Supplementary Figures regenerated cleanly.")
+    print("[A31 FIGURES v4.1 OK] Figure_1..3 and Figure_S1..S3 regenerated in 100% embedded CID TrueType Times New Roman.")
 
 
 if __name__ == "__main__":

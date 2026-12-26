@@ -11,6 +11,9 @@
   },
   "metadata": {
     "topic_id": "O10",
+    "article_folder": "Article 31 骨科老年髋部骨折手术Phase3重建IPD竞争风险权衡",
+    "target_journal_option_a": "Journal of Orthopaedic Translation",
+    "target_journal_option_b": "British Journal of Surgery",
     "seed": 20261225,
     "n_track_a_rcts": 17,
     "n_track_a_modern": 9,
@@ -2646,6 +2649,145 @@
           "p": 0.4191
         }
       ]
+    },
+    "pe_modern_patient_level_figved": {
+      "endpoint": "pe_modern_patient_level_figved",
+      "horizon": "12m",
+      "sparse": true,
+      "k_total": 4,
+      "k_estimable": 3,
+      "excluded_double_zero": [
+        "Figved 2009 / Langslet 2014"
+      ],
+      "events_arm1": 12,
+      "n_arm1": 920,
+      "events_arm0": 3,
+      "n_arm0": 906,
+      "rate_arm1_pct": 1.3,
+      "rate_arm0_pct": 0.33,
+      "events_arm1_all": 12,
+      "n_arm1_all": 1028,
+      "events_arm0_all": 3,
+      "n_arm0_all": 1011,
+      "studies": [
+        {
+          "trial": "Fernandez 2022 (WHiTE 5)",
+          "e1": 5,
+          "n1": 610,
+          "e0": 2,
+          "n0": 615,
+          "rr": 2.52,
+          "ci_lo": 0.491,
+          "ci_hi": 12.942,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2020/2023",
+          "e1": 1,
+          "n1": 200,
+          "e0": 0,
+          "n0": 200,
+          "rr": 3,
+          "ci_lo": 0.123,
+          "ci_hi": 73.204,
+          "single_zero_cc": true
+        },
+        {
+          "trial": "Moerman 2017",
+          "e1": 6,
+          "n1": 110,
+          "e0": 1,
+          "n0": 91,
+          "rr": 4.964,
+          "ci_lo": 0.609,
+          "ci_hi": 40.481,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.2329,
+        "ci_hi": 44.5002,
+        "p": 0.1955,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 0.251,
+        "Q_p": 0.8819,
+        "df": 2,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 3.2191,
+        "ci_lo": 1.2688,
+        "ci_hi": 8.1672,
+        "p": 0.0326,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.9731,
+        "ci_hi": 10.6493,
+        "p": 0.0555
+      },
+      "pm_knha_rr": {
+        "est": 3.2191,
+        "ci_lo": 0.2329,
+        "ci_hi": 44.5002,
+        "p": 0.1955,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.57,
+        "ci_lo": -1.05,
+        "ci_hi": 2.2,
+        "p": 0.2693
+      },
+      "reml_knha_rd_all_pp": {
+        "k": 4,
+        "est": 0.2,
+        "ci_lo": -0.61,
+        "ci_hi": 1.01,
+        "p": 0.4886
+      },
+      "mh_rr": {
+        "est": 3.7109,
+        "ci_lo": 1.0447,
+        "ci_hi": 13.1821,
+        "p": 0.0426
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 3,
+        "est": 3.7623,
+        "ci_lo": 1.0532,
+        "ci_hi": 13.4394,
+        "p": 0.0414,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "Fernandez 2022 (WHiTE 5)",
+          "rr": 4.2646,
+          "ci_lo": 0,
+          "ci_hi": 370153.9864,
+          "p": 0.352
+        },
+        {
+          "omitted": "Parker 2020/2023",
+          "rr": 3.2563,
+          "ci_lo": 0.0008,
+          "ci_hi": 13979.4602,
+          "p": 0.3238
+        },
+        {
+          "omitted": "Moerman 2017",
+          "rr": 2.6134,
+          "ci_lo": 0.0002,
+          "ci_hi": 32883.5864,
+          "p": 0.4191
+        }
+      ]
     }
   },
   "track_b_metafor": {
@@ -2830,6 +2972,172 @@
           "ci_lo": 0.5593,
           "ci_hi": 1.9936,
           "p": 0.8238
+        }
+      ]
+    },
+    "mortality_12m_modern_rct_only": {
+      "endpoint": "mortality_12m_modern_rct_only",
+      "horizon": "12m",
+      "sparse": false,
+      "k_total": 5,
+      "k_estimable": 5,
+      "excluded_double_zero": [],
+      "events_arm1": 34,
+      "n_arm1": 339,
+      "events_arm0": 35,
+      "n_arm0": 362,
+      "rate_arm1_pct": 10.03,
+      "rate_arm0_pct": 9.67,
+      "events_arm1_all": 34,
+      "n_arm1_all": 339,
+      "events_arm0_all": 35,
+      "n_arm0_all": 362,
+      "studies": [
+        {
+          "trial": "van den Bekerom 2010 / Tol 2017",
+          "e1": 16,
+          "n1": 115,
+          "e0": 18,
+          "n0": 137,
+          "rr": 1.059,
+          "ci_lo": 0.566,
+          "ci_hi": 1.981,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Keating 2005/2006 (3-arm concurrent)",
+          "e1": 4,
+          "n1": 69,
+          "e0": 6,
+          "n0": 69,
+          "rr": 0.667,
+          "ci_lo": 0.197,
+          "ci_hi": 2.259,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Blomfeldt 2007 / Hedbeck 2011",
+          "e1": 4,
+          "n1": 60,
+          "e0": 3,
+          "n0": 60,
+          "rr": 1.333,
+          "ci_lo": 0.312,
+          "ci_hi": 5.704,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Parker 2019/2023",
+          "e1": 4,
+          "n1": 52,
+          "e0": 2,
+          "n0": 53,
+          "rr": 2.038,
+          "ci_lo": 0.39,
+          "ci_hi": 10.654,
+          "single_zero_cc": false
+        },
+        {
+          "trial": "Mouzopoulos 2008",
+          "e1": 6,
+          "n1": 43,
+          "e0": 6,
+          "n0": 43,
+          "rr": 1,
+          "ci_lo": 0.35,
+          "ci_hi": 2.857,
+          "single_zero_cc": false
+        }
+      ],
+      "reml_knha_rr": {
+        "est": 1.0559,
+        "ci_lo": 0.5593,
+        "ci_hi": 1.9936,
+        "p": 0.8238,
+        "tau2": 0,
+        "I2": 0,
+        "Q": 1.263,
+        "Q_p": 0.8677,
+        "df": 4,
+        "test": "adhoc_modified_knha"
+      },
+      "reml_knha_untruncated_rr": {
+        "est": 1.0559,
+        "ci_lo": 0.7389,
+        "ci_hi": 1.509,
+        "p": 0.6939,
+        "test": "knha_untruncated"
+      },
+      "reml_wald_rr": {
+        "est": 1.0559,
+        "ci_lo": 0.6742,
+        "ci_hi": 1.6537,
+        "p": 0.8121
+      },
+      "pm_knha_rr": {
+        "est": 1.0559,
+        "ci_lo": 0.5593,
+        "ci_hi": 1.9936,
+        "p": 0.8238,
+        "tau2": 0,
+        "I2": 0
+      },
+      "reml_knha_rd_pp": {
+        "est": 0.77,
+        "ci_lo": -5.07,
+        "ci_hi": 6.61,
+        "p": 0.7326
+      },
+      "mh_rr": {
+        "est": 1.0606,
+        "ci_lo": 0.6795,
+        "ci_hi": 1.6555,
+        "p": 0.7956
+      },
+      "glmm_or": {
+        "model": "UM.FS",
+        "k_used": 5,
+        "est": 1.0686,
+        "ci_lo": 0.6472,
+        "ci_hi": 1.7643,
+        "p": 0.7955,
+        "tau2": 0
+      },
+      "leave1out": [
+        {
+          "omitted": "van den Bekerom 2010 / Tol 2017",
+          "rr": 1.0528,
+          "ci_lo": 0.3705,
+          "ci_hi": 2.991,
+          "p": 0.8854
+        },
+        {
+          "omitted": "Keating 2005/2006 (3-arm concurrent)",
+          "rr": 1.1346,
+          "ci_lo": 0.5184,
+          "ci_hi": 2.4832,
+          "p": 0.6433
+        },
+        {
+          "omitted": "Blomfeldt 2007 / Hedbeck 2011",
+          "rr": 1.0303,
+          "ci_lo": 0.479,
+          "ci_hi": 2.216,
+          "p": 0.9091
+        },
+        {
+          "omitted": "Parker 2019/2023",
+          "rr": 1.0022,
+          "ci_lo": 0.4702,
+          "ci_hi": 2.1361,
+          "p": 0.9933
+        },
+        {
+          "omitted": "Mouzopoulos 2008",
+          "rr": 1.0688,
+          "ci_lo": 0.4775,
+          "ci_hi": 2.3924,
+          "p": 0.8096
         }
       ]
     },
@@ -5631,7 +5939,7 @@
         }
       },
       "UK_NJR_2026": {
-        "source": "National Joint Registry (UK NJR) 23rd Annual Report 2026 \u2014 Hips (2003 - 31 Dec 2025)",
+        "source": "National Joint Registry (UK NJR) 23rd Annual Report 2026 — Hips (2003 - 31 Dec 2025)",
         "total_primary_hips": 1807056,
         "fnf_n_revision": 70145,
         "fnf_n_mortality": 70093,

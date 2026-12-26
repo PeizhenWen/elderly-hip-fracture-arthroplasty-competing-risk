@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Article 31 (Clean Rebuilt Pipeline)
+Article 31 (v3.2 Clean Rebuilt Pipeline — G2A-10)
 Two separate horizon-matched RCT meta-analyses (17 fixation RCTs; 15 THA vs HA RCTs)
 executed in R via metafor::rma.uni(REML, knha) + Mantel-Haenszel + Binomial-Normal GLMM,
 paired with a single strictly risk-table-constrained WHiTE 5 Guyot (2012) IPD
 reconstruction (0-12m survRM2::rmst2; zero flag-flipping; exact monthly risk-table parity).
 
-HARD HYGIENE GUARANTEES (final):
+HARD HYGIENE GUARANTEES (v3.2):
   1. ZERO synthetic HEALTH death/censoring times, ZERO Fine-Gray/CIF on fabricated times,
      ZERO Gaussian copula competing-risk simulation. HEALTH is reported strictly via
      published NEJM 2019 HRs, 24-month counts, and algebraic Frechet event-ordering bounds.
@@ -28,7 +28,7 @@ from lifelines import KaplanMeierFitter
 
 warnings.filterwarnings("ignore")
 
-BASE = pathlib.Path(__file__).resolve().parent.parent
+BASE = pathlib.Path(str(Path(__file__).resolve().parents[1]))
 RAW_DIR = BASE / "_WORK" / "01_raw_data"
 PDF_DIR = RAW_DIR / "primary" / "oa_rct_pdfs"
 RES_DIR = BASE / "_WORK" / "03_results"
@@ -394,10 +394,12 @@ def build_meta_inputs(df_a, df_b):
         "reoperation_12m_exact": collect_rows(mod_a[mod_a["reop_m"] == 12], "reop_cem", "n_cem", "reop_unc", "n_unc", "12m", sparse=True),
         "dislocation_modern": collect_rows(mod_a, "disloc_cem", "n_cem", "disloc_unc", "n_unc", "as_reported", sparse=True),
         "pe_modern": collect_rows(mod_a, "pe_cem", "n_cem", "pe_unc", "n_unc", "12m", sparse=True),
+        "pe_modern_patient_level_figved": collect_rows(mod_a, "pe_cem", "n_mort_cem", "pe_unc", "n_mort_unc", "12m", sparse=True),
     }
 
     track_b = {
         "mortality_12m_modern_exact": collect_rows(mod_b, "d_12m_tha", "n_tha", "d_12m_ha", "n_ha", "12m", exclude=TRACK_B_NOT_12M, sparse=False),
+        "mortality_12m_modern_rct_only": collect_rows(mod_b, "d_12m_tha", "n_tha", "d_12m_ha", "n_ha", "12m", exclude=TRACK_B_NOT_12M | QUASI_RAND, sparse=False),
         "mortality_24m_modern_published": collect_rows(mod_b, "d_24m_tha", "n_tha", "d_24m_ha", "n_ha", "24m", sparse=False),
         "mortality_4y_modern_published": collect_rows(mod_b[mod_b["d_late_m"] == 48], "d_late_tha", "n_tha", "d_late_ha", "n_ha", "48m", sparse=False),
         "mortality_5y_modern_published": collect_rows(mod_b[mod_b["d_late_m"] == 60], "d_late_tha", "n_tha", "d_late_ha", "n_ha", "60m", sparse=False),
@@ -444,7 +446,7 @@ def main():
 
     # 4. Run R metafor + survRM2 script
     env = os.environ.copy()
-    if os.environ.get("R_LIBS_USER"): env["R_LIBS_USER"] = os.environ["R_LIBS_USER"]
+    env["R_LIBS_USER"] = f"{BASE / '_WORK' / 'r_lib'}:<REPO_ROOT>"
     r_script = CODE_DIR / "02_r_metafor_and_rmst.R"
     subprocess.run(["/opt/homebrew/bin/Rscript", str(r_script)], check=True, env=env)
 
@@ -485,7 +487,7 @@ def main():
         "rct_definition": f"Langslet 2014 only using patient-level denominators ({l5_ev}/{l5_n} = {l5_pct:.2f}%). Parker 2010 is a legacy stem and is not in this denominator.",
     })
 
-    # 5. Assemble clean final master_results.json (ZERO synthetic HEALTH / linspace / copula!)
+    # 5. Assemble clean v3.2 master_results.json (ZERO synthetic HEALTH / linspace / copula!)
     master = {
         "schema_version": "3.2.0",
         "code_hygiene_audit": {
@@ -500,8 +502,8 @@ def main():
         "metadata": {
             "topic_id": meta_corpus.get("topic_id", "A31"),
             "article_folder": BASE.name,
-            "target_journal_option_a": "unspecified",
-            "target_journal_option_b": "unspecified",
+            "target_journal_option_a": "Journal of Orthopaedic Translation",
+            "target_journal_option_b": "British Journal of Surgery",
             "seed": SEED,
             "n_track_a_rcts": 17,
             "n_track_a_modern": int((df_a["gen"] == "modern").sum()),
@@ -530,7 +532,20 @@ def main():
     with open(RES_DIR / "master_results.json", "w", encoding="utf-8") as f:
         json.dump(master, f, ensure_ascii=False, indent=2)
 
-    print("[A31 final PIPELINE OK] master_results.json written cleanly with ZERO synthetic HEALTH / linspace IPD / flag flips.")
+    sl_path = BASE / "_WORK" / "stats_ledger.json"
+    if sl_path.exists():
+        sl = json.loads(sl_path.read_text(encoding="utf-8"))
+        sl.update({
+            "version": "v4.1_BJJ_Astra_Arbitrated_Sealed",
+            "track_a_metafor": master["track_a_metafor"],
+            "track_b_metafor": master["track_b_metafor"],
+            "white5_strict_guyot_and_rmst": master["white5_strict_guyot_and_rmst"],
+            "health_published_24m": master["health_published_24m"],
+            "registry_background_context": master["registry_background_context"],
+        })
+        sl_path.write_text(json.dumps(sl, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print("[A31 v4.1 PIPELINE OK] master_results.json & stats_ledger.json written cleanly with ZERO synthetic HEALTH / linspace IPD / flag flips.")
 
 
 if __name__ == "__main__":
